@@ -1,0 +1,4642 @@
+{
+ "generatedAt": "2026-12-12T09:34:44.563Z",
+ "sections": {
+  "good": {
+   "title": "Good News",
+   "blurb": "Uplifting stories of progress, kindness and solutions."
+  },
+  "calm": {
+   "title": "Calm Briefing",
+   "blurb": "Stay informed — the facts, minus the graphic details."
+  },
+  "mind": {
+   "title": "Mind & Wellbeing",
+   "blurb": "Secular articles on meditation, yoga, self-awareness and understanding."
+  }
+ },
+ "sources": [
+  {
+   "id": "gnn",
+   "name": "Good News Network",
+   "site": "https://www.goodnewsnetwork.org",
+   "section": "good"
+  },
+  {
+   "id": "rtbc",
+   "name": "Reasons to be Cheerful",
+   "site": "https://reasonstobecheerful.world",
+   "section": "good"
+  },
+  {
+   "id": "optimist",
+   "name": "The Optimist Daily",
+   "site": "https://www.optimistdaily.com",
+   "section": "good"
+  },
+  {
+   "id": "ggg",
+   "name": "Good Good Good",
+   "site": "https://www.goodgoodgood.co",
+   "section": "good"
+  },
+  {
+   "id": "fixthenews",
+   "name": "Fix The News",
+   "site": "https://fixthenews.com",
+   "section": "good"
+  },
+  {
+   "id": "nicenews",
+   "name": "Nice News",
+   "site": "https://nicenews.com",
+   "section": "good"
+  },
+  {
+   "id": "sunnyskyz",
+   "name": "Sunny Skyz",
+   "site": "https://www.sunnyskyz.com",
+   "section": "good"
+  },
+  {
+   "id": "conversation",
+   "name": "The Conversation",
+   "site": "https://theconversation.com",
+   "section": "calm"
+  },
+  {
+   "id": "bbc-sci",
+   "name": "BBC Science & Environment",
+   "site": "https://www.bbc.co.uk/news",
+   "section": "calm"
+  },
+  {
+   "id": "bbc-world",
+   "name": "BBC World",
+   "site": "https://www.bbc.co.uk/news",
+   "section": "calm"
+  },
+  {
+   "id": "npr",
+   "name": "NPR News",
+   "site": "https://www.npr.org",
+   "section": "calm"
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "site": "https://www.sciencedaily.com",
+   "section": "calm"
+  },
+  {
+   "id": "nasa",
+   "name": "NASA",
+   "site": "https://www.nasa.gov",
+   "section": "calm"
+  },
+  {
+   "id": "smithsonian",
+   "name": "Smithsonian Magazine",
+   "site": "https://www.smithsonianmag.com",
+   "section": "calm"
+  },
+  {
+   "id": "tangle",
+   "name": "Tangle (balanced politics)",
+   "site": "https://www.readtangle.com",
+   "section": "calm"
+  },
+  {
+   "id": "greatergood",
+   "name": "Greater Good Magazine (UC Berkeley)",
+   "site": "https://greatergood.berkeley.edu",
+   "section": "mind"
+  },
+  {
+   "id": "mindful",
+   "name": "Mindful",
+   "site": "https://www.mindful.org",
+   "section": "mind"
+  },
+  {
+   "id": "psyche",
+   "name": "Psyche",
+   "site": "https://psyche.co",
+   "section": "mind"
+  },
+  {
+   "id": "yogajournal",
+   "name": "Yoga Journal",
+   "site": "https://www.yogajournal.com",
+   "section": "mind"
+  },
+  {
+   "id": "zenhabits",
+   "name": "Zen Habits",
+   "site": "https://zenhabits.net",
+   "section": "mind"
+  },
+  {
+   "id": "bigthink",
+   "name": "Big Think",
+   "site": "https://bigthink.com",
+   "section": "mind"
+  }
+ ],
+ "status": [
+  {
+   "id": "gnn",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "id": "rtbc",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "id": "optimist",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "id": "ggg",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "id": "fixthenews",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "id": "nicenews",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "id": "sunnyskyz",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "id": "conversation",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "id": "bbc-sci",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "id": "bbc-world",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "id": "npr",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "id": "sciencedaily",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "id": "nasa",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "id": "smithsonian",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "id": "tangle",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "id": "greatergood",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "id": "mindful",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "id": "psyche",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "id": "yogajournal",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "id": "zenhabits",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "id": "bigthink",
+   "ok": true,
+   "count": 10
+  }
+ ],
+ "stats": {
+  "total": 218,
+  "filteredOut": 23
+ },
+ "articles": [
+  {
+   "id": "9e0e0ba10356",
+   "title": "Synagogues go solar for Hanukkah — and more good news from this week: December 12, 2026",
+   "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-12-2026",
+   "published": "2026-12-12T08:00:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1c094e3a0d98507f43889d_Good-News-This-Week-December-12-2026.jpg",
+   "categories": [],
+   "displayTitle": "Synagogues go solar for Hanukkah — and more good news from this week: December 12, 2026",
+   "summary": "Your weekly roundup of the best good news worth celebrating...",
+   "topics": [
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "922dfbeb01b3",
+   "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-12T07:42:08.000Z",
+   "sourceId": "bbc-world",
+   "source": "BBC World",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg",
+   "categories": [],
+   "displayTitle": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+   "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "e8e0c96d4ee7",
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-12T07:37:42.000Z",
+   "sourceId": "bbc-world",
+   "source": "BBC World",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+   "categories": [],
+   "displayTitle": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "4652ccbe00ff",
+   "title": "Rare bats get £260,000 home renovation to protect species",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-12T07:12:44.000Z",
+   "sourceId": "bbc-sci",
+   "source": "BBC Science & Environment",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6955/live/b624a880-f49b-11f1-8195-9b194497d3ab.png",
+   "categories": [],
+   "displayTitle": "Rare bats get £260,000 home renovation to protect species",
+   "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "30d8919827db",
+   "title": "Listen — Direct detection dark matter searches",
+   "link": "https://bigthink.com/starts-with-a-bang/listen-direct-detection-dark-matter-searches/",
+   "published": "2026-12-12T06:49:27.000Z",
+   "sourceId": "bigthink",
+   "source": "Big Think",
+   "section": "mind",
+   "image": "https://bigthink.com/wp-content/uploads/2026/12/LZ-inner-photomultiplier.jpg?quality=85&w=640",
+   "categories": [],
+   "displayTitle": "Listen — Direct detection dark matter searches",
+   "summary": "Astrophysically, the evidence in support of dark matter in our Universe is overwhelming, coming from an extraordinary suite of independent lines of evidence.",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "e8b5b48c6257",
+   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-12T06:02:14.000Z",
+   "sourceId": "bbc-world",
+   "source": "BBC World",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+   "categories": [],
+   "displayTitle": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "0d37df0cd304",
+   "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+   "published": "2026-12-12T05:05:00.000Z",
+   "sourceId": "nasa",
+   "source": "NASA",
+   "section": "calm",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&#038;h=1077&#038;fit=clip",
+   "categories": [
+    "APOD"
+   ],
+   "displayTitle": "APOD: 2026 December 12 – Phaethon’s Brood",
+   "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "topics": [
+    "Science"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "f267dc567549",
+   "title": "Senate passes funding bill to avert US government shutdown",
+   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-12T03:54:14.000Z",
+   "sourceId": "bbc-world",
+   "source": "BBC World",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+   "categories": [],
+   "displayTitle": "Senate passes funding bill to avert US government shutdown",
+   "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "91273c03d513",
+   "title": "With Heavy Metal Nonprofit, Headbangers Can Help Protect Mother Earth Through Music",
+   "link": "https://nicenews.com/environment/savage-lands-pacific-forest-trust-heavy-metal-music-nature/",
+   "published": "2026-12-11T23:30:00.000Z",
+   "sourceId": "nicenews",
+   "source": "Nice News",
+   "section": "good",
+   "image": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/Adanac-Ranch-8-—-courtesy-of-Pacific-Forest-Trust.jpg",
+   "categories": [
+    "Environment"
+   ],
+   "displayTitle": "With Heavy Metal Nonprofit, Headbangers Can Help Protect Mother Earth Through Music",
+   "summary": "What do metalheads and eco-enthusiasts have in common? Maybe more than you’d think. Musicians often use their work to champion causes they care about — to shout a message from the rooftops, as it were.",
+   "topics": [
+    "Environment",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "bdee5ac86707",
+   "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+   "published": "2026-12-11T22:58:14.000Z",
+   "sourceId": "npr",
+   "source": "NPR News",
+   "section": "calm",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x2240+0+0/resize/3360x2240!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2Fd8%2F6f6d44974cc7ad6fbfa116a4977f%2Fap22203539067633.jpg",
+   "categories": [],
+   "displayTitle": "For nine days, millions of Americans have been locked out of their retirement accounts",
+   "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "d0821b7ab418",
+   "title": "Neil the Seal Has Caused So Much Chaos in Tasmania That the Australian State Just Released a 27-Page Management Plan",
+   "link": "https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/",
+   "published": "2026-12-11T22:30:01.000Z",
+   "sourceId": "smithsonian",
+   "source": "Smithsonian Magazine",
+   "section": "calm",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/gCSD8GDaKYBDkYlQy_gd9UJM_hM=/420x240/filters:focal(778x459:779x460)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3c/e7/3ce713f7-cd09-49db-a6f5-40d87c37a3d9/screenshot_2026-12-09_at_124740pm.png",
+   "categories": [],
+   "displayTitle": "Neil the Seal Has Caused So Much Chaos in Tasmania That the Australian State Just Released a 27-Page Management Plan",
+   "summary": "The government put the system in place to protect both the pinniped and the public",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "2acccaa578da",
+   "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+   "published": "2026-12-11T22:05:31.000Z",
+   "sourceId": "npr",
+   "source": "NPR News",
+   "section": "calm",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7892x5261+0+0/resize/7892x5261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Ff3%2F545cf03b433cba69004895810640%2Fgettyimages-2308807486.jpg",
+   "categories": [],
+   "displayTitle": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+   "summary": "S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "05718f9d0ef4",
+   "title": "This new app brings back the magic of voicemails, with strangers leaving uplifting messages for anyone who needs it",
+   "link": "https://www.goodgoodgood.co/articles/after-the-beep-anonymous-voice-mail-kindness",
+   "published": "2026-12-11T22:04:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1c729d0a7ad7e8d439c1a7_6b1c729cc49d7c76f0520609_after-the-beep-anonymous-voice-mail-kindness-featured.webp",
+   "categories": [],
+   "displayTitle": "This new app brings back the magic of voicemails, with strangers leaving uplifting messages for anyone who needs it",
+   "summary": "Someone left a pep talk. Someone else left a pizza order. Ben Howdle’s new app is full of surprises and kindness.",
+   "topics": [
+    "Community",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "189e1567f9fc",
+   "title": "The Records of the World Went Digital. But in the Age of Cyberattacks and Deepfakes, One Camera Company Is Manifesting a Microfilm Revival",
+   "link": "https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/",
+   "published": "2026-12-11T21:51:53.000Z",
+   "sourceId": "smithsonian",
+   "source": "Smithsonian Magazine",
+   "section": "calm",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/JsrUeFGaapygM9Zjtq2kPGPRfq4=/420x240/filters:focal(640x424:641x425)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/06/bf/06bf7500-2422-4f8c-9384-20ee78c41ef3/1280px-poste_de_montage_de_microfilms_338-4-004.jpg",
+   "categories": [],
+   "displayTitle": "The Records of the World Went Digital. But in the Age of Cyberattacks and Deepfakes, One Camera Company Is Manifesting a Microfilm Revival",
+   "summary": "Kodak announced the relaunch of its microfilm line, which it discontinued just three years ago.",
+   "topics": [
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "b11fa12f0392",
+   "title": "These Strange Twin Cyclones Were Spinning in Opposite Directions Next to Each Other on Either Side of the Equator",
+   "link": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/",
+   "published": "2026-12-11T21:00:37.000Z",
+   "sourceId": "smithsonian",
+   "source": "Smithsonian Magazine",
+   "section": "calm",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/mi0iYHrCOZ3zw5CkMBxHFNbFFhM=/420x240/filters:focal(1080x802:1081x803)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9e/ad/9ead86d2-38a8-4c89-bf7b-9a7d886a6bbc/twincyclones_vir_20261210.jpg",
+   "categories": [],
+   "displayTitle": "These Strange Twin Cyclones Were Spinning in Opposite Directions Next to Each Other on Either Side of the Equator",
+   "summary": "Scientists have never seen a cyclone—also called a hurricane or typhoon, depending on location—cross the Equator.",
+   "topics": [
+    "Environment",
+    "Science"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "303d976e6996",
+   "title": "How AOC’s Senate Run Just Handed 2028 to Moderate Democrats",
+   "link": "https://www.readtangle.com/how-aocs-senate-run-just-handed-2028-to-moderate-democrats/",
+   "published": "2026-12-11T21:00:12.000Z",
+   "sourceId": "tangle",
+   "source": "Tangle (balanced politics)",
+   "section": "calm",
+   "image": "https://i.ytimg.com/vi/q1-9Ta55ekE/hqdefault.jpg",
+   "categories": [],
+   "displayTitle": "How AOC’s Senate Run Just Handed 2028 to Moderate Democrats",
+   "summary": "Who carries the progressive torch now that AOC is running for Senate? Isaac, Kmele and Adam react to Rep.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "85cd401033ac",
+   "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+   "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T20:56:01.000Z",
+   "sourceId": "bbc-world",
+   "source": "BBC World",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+   "categories": [],
+   "displayTitle": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+   "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+   "topics": [
+    "Animals",
+    "Science",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ca55e89f8f17",
+   "title": "Philadelphia's Penn Museum Overhauls Its Ancient Egyptian Gallery to 'Humanize the Ancient Egyptians,' Pharaohs and Fishermen Alike",
+   "link": "https://www.smithsonianmag.com/smart-news/philadelphia-penn-museum-overhauls-its-ancient-egyptian-gallery-to-humanize-the-ancient-egyptians-pharaohs-and-fishermen-alike-180990022/",
+   "published": "2026-12-11T19:37:26.000Z",
+   "sourceId": "smithsonian",
+   "source": "Smithsonian Magazine",
+   "section": "calm",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/ma6HgjSj6eeAObrPI9HTk4sJOjU=/420x240/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/89/ce/89ce57ae-842a-44b7-aa55-b8faee9bf1f3/893113e8-c06a-4b17-b8c3-c9cb1064852a.jpeg",
+   "categories": [],
+   "displayTitle": "Philadelphia's Penn Museum Overhauls Its Ancient Egyptian Gallery to 'Humanize the Ancient Egyptians,' Pharaohs and Fishermen Alike",
+   "summary": "While the centerpiece of the revamped gallery is a monumental, 4,300-year-old tomb, the museum is aiming to highlight the lives, relationships, desires and daily habits of everyday ancient Egyptians",
+   "topics": [
+    "Animals",
+    "Innovation",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "b19c20074f83",
+   "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+   "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T19:32:10.000Z",
+   "sourceId": "bbc-world",
+   "source": "BBC World",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg",
+   "categories": [],
+   "displayTitle": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+   "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "5da5767a60c8",
+   "title": "Historical Wind Tunnel Gallery",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+   "published": "2026-12-11T19:22:28.000Z",
+   "sourceId": "nasa",
+   "source": "NASA",
+   "section": "calm",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg?w=1440",
+   "categories": [
+    "Beginners Guide to Aeronautics"
+   ],
+   "displayTitle": "Historical Wind Tunnel Gallery",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA.",
+   "topics": [
+    "Community",
+    "Space"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "a2bdc26a967b",
+   "title": "Tortoise Pose Teaches You to Release Stubborn Attachments in Your Body and Mind",
+   "link": "https://www.yogajournal.com/practice/how-to-prep-for-kurmasana-explainer/",
+   "published": "2026-12-11T19:10:57.000Z",
+   "sourceId": "yogajournal",
+   "source": "Yoga Journal",
+   "section": "mind",
+   "image": "https://cdn.yogajournal.com/wp-content/uploads/2026/12/Featured-Images-Updated-2026-12-11T134808.104.png?width=1200",
+   "categories": [
+    "Practice Yoga",
+    "Archives",
+    "evergreen"
+   ],
+   "displayTitle": "Tortoise Pose Teaches You to Release Stubborn Attachments in Your Body and Mind",
+   "summary": "Learn to balance effort with surrender.",
+   "topics": [
+    "Yoga"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "bddd8792ef68",
+   "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
+   "published": "2026-12-11T19:02:25.000Z",
+   "sourceId": "npr",
+   "source": "NPR News",
+   "section": "calm",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6048x4024+0+0/resize/6048x4024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2F72%2F0cd87cdc40fe9d2bdfe693bf6c03%2Fsyracuse-crunch-3.jpg",
+   "categories": [],
+   "displayTitle": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
+   "summary": "Move over free bobbleheads and t-shirts! Teams across men's sports are tapping into fiction — mostly romance and fantasy — in the hopes of earning new fans and revenue.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "8400979a9c0f",
+   "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+   "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+   "published": "2026-12-11T18:26:52.000Z",
+   "sourceId": "npr",
+   "source": "NPR News",
+   "section": "calm",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8066x5377+0+0/resize/8066x5377!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F70%2Fe4%2F11db280343ecbc5933637d148bb5%2Fap26345480003586.jpg",
+   "categories": [],
+   "displayTitle": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+   "summary": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
+   "topics": [
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "20c328dea126",
+   "title": "Public Square: How a story about an election became a series about community",
+   "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+   "published": "2026-12-11T17:55:20.000Z",
+   "sourceId": "npr",
+   "source": "NPR News",
+   "section": "calm",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2953+0+0/resize/3000x2953!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc0%2Fdc%2Fc9ff4d65498388544c2f8f6e0362%2Fnpr-public-square-grid-timmerman-square-lede.jpg",
+   "categories": [],
+   "displayTitle": "Public Square: How a story about an election became a series about community",
+   "summary": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "e37c0436687a",
+   "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+   "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T17:48:41.000Z",
+   "sourceId": "bbc-world",
+   "source": "BBC World",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c88/live/eb652920-f545-11f1-a11e-7d1d67700488.jpg",
+   "categories": [],
+   "displayTitle": "Napoleon sword sells for €3.16m but must remain permanently in France",
+   "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "aed6a4f2b2cd",
+   "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
+   "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T17:06:23.000Z",
+   "sourceId": "bbc-sci",
+   "source": "BBC Science & Environment",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55d6/live/af6a2f60-f595-11f1-8195-9b194497d3ab.jpg",
+   "categories": [],
+   "displayTitle": "Will there be clear skies for the peak of the Geminid meteor shower?",
+   "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "a33f0d863b4e",
+   "title": "Basic Object Motion",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+   "published": "2026-12-11T17:05:34.000Z",
+   "sourceId": "nasa",
+   "source": "NASA",
+   "section": "calm",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg?w=701",
+   "categories": [
+    "Beginners Guide to Aeronautics",
+    "Aeronautics STEM"
+   ],
+   "displayTitle": "Basic Object Motion",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "eff0be95d6ba",
+   "title": "Motion of Free Falling Object",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+   "published": "2026-12-11T17:04:57.000Z",
+   "sourceId": "nasa",
+   "source": "NASA",
+   "section": "calm",
+   "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg?w=600",
+   "categories": [
+    "Beginners Guide to Aeronautics",
+    "Aeronautics STEM"
+   ],
+   "displayTitle": "Motion of Free Falling Object",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "e38876faaafc",
+   "title": "Free Fall without Air Resistance",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+   "published": "2026-12-11T17:04:40.000Z",
+   "sourceId": "nasa",
+   "source": "NASA",
+   "section": "calm",
+   "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg?w=600",
+   "categories": [
+    "Beginners Guide to Aeronautics",
+    "Aeronautics STEM"
+   ],
+   "displayTitle": "Free Fall without Air Resistance",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
+   "topics": [
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "e2073fb23252",
+   "title": "Falling Object with Air Resistance",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+   "published": "2026-12-11T17:04:24.000Z",
+   "sourceId": "nasa",
+   "source": "NASA",
+   "section": "calm",
+   "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg?w=600",
+   "categories": [
+    "Beginners Guide to Aeronautics",
+    "Aeronautics STEM"
+   ],
+   "displayTitle": "Falling Object with Air Resistance",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces.",
+   "topics": [
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "d6cdd79b7c82",
+   "title": "Aircraft Motion – Newton’s first law",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+   "published": "2026-12-11T17:03:30.000Z",
+   "sourceId": "nasa",
+   "source": "NASA",
+   "section": "calm",
+   "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg?w=600",
+   "categories": [
+    "Beginners Guide to Aeronautics",
+    "Aeronautics STEM"
+   ],
+   "displayTitle": "Aircraft Motion – Newton’s first law",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686.",
+   "topics": [
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "53bcd3a59c94",
+   "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+   "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T17:03:26.000Z",
+   "sourceId": "bbc-world",
+   "source": "BBC World",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
+   "categories": [],
+   "displayTitle": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+   "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "c2535ec05fef",
+   "title": "Aircraft Translations",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+   "published": "2026-12-11T17:03:11.000Z",
+   "sourceId": "nasa",
+   "source": "NASA",
+   "section": "calm",
+   "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg?w=600",
+   "categories": [
+    "Beginners Guide to Aeronautics",
+    "Aeronautics STEM"
+   ],
+   "displayTitle": "Aircraft Translations",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another.",
+   "topics": [
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "7fa4b0340397",
+   "title": "Airplane Parts and Function",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+   "published": "2026-12-11T17:02:03.000Z",
+   "sourceId": "nasa",
+   "source": "NASA",
+   "section": "calm",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg?w=2048",
+   "categories": [
+    "Beginners Guide to Aeronautics",
+    "Aeronautics STEM"
+   ],
+   "displayTitle": "Airplane Parts and Function",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another.",
+   "topics": [
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "0105148a60f0",
+   "title": "Fuselage",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+   "published": "2026-12-11T17:01:46.000Z",
+   "sourceId": "nasa",
+   "source": "NASA",
+   "section": "calm",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg?w=2048",
+   "categories": [
+    "Beginners Guide to Aeronautics",
+    "Aeronautics STEM"
+   ],
+   "displayTitle": "Fuselage",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft.",
+   "topics": [
+    "Innovation",
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ee3a9a409a7e",
+   "title": "This Relaxation Exercise Is Incredibly Simple—and You Can Do It Anywhere",
+   "link": "https://www.yogajournal.com/practice/quick-relaxation-exercise/",
+   "published": "2026-12-11T16:54:15.000Z",
+   "sourceId": "yogajournal",
+   "source": "Yoga Journal",
+   "section": "mind",
+   "image": "https://cdn.yogajournal.com/wp-content/uploads/2026/12/Featured-Images-Updated-2026-12-11T115314.290.png?width=1200",
+   "categories": [
+    "Practice Yoga",
+    "Archives",
+    "evergreen"
+   ],
+   "displayTitle": "This Relaxation Exercise Is Incredibly Simple—and You Can Do It Anywhere",
+   "summary": "Breathe in, breathe out.",
+   "topics": [
+    "Meditation",
+    "Yoga"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "a972ab12d2b8",
+   "title": "More of your questions, answered.",
+   "link": "https://www.readtangle.com/more-of-your-questions-answered-december-2026/",
+   "published": "2026-12-11T16:50:00.000Z",
+   "sourceId": "tangle",
+   "source": "Tangle (balanced politics)",
+   "section": "calm",
+   "image": "https://storage.ghost.io/c/4a/93/4a939b47-6a19-4b38-a13c-89d5a0f0d6dd/content/images/2026/12/Mail-Bag-V1.png",
+   "categories": [
+    "Friday edition",
+    "Reader mailbag",
+    "Tangle expansion",
+    "USAID",
+    "USAID Files",
+    "Measles outbreaks",
+    "Measles vaccine",
+    "AI",
+    "Left and Right",
+    "Trump lawsuits",
+    "Scott Bessent",
+    "Wall Street Journal",
+    "John Bolton",
+    "Mar-a-Lago search",
+    "Classified documents",
+    "Ranked Choice Voting",
+    "Alaska"
+   ],
+   "displayTitle": "More of your questions, answered.",
+   "summary": "Tackling some timely topics as the year winds down.",
+   "topics": [
+    "Health",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "394c82ae0e8f",
+   "title": "This Psychologist Wrote the Book on Altered States of Consciousness—Literally",
+   "link": "https://www.yogajournal.com/lifestyle/psychedelics-interview/",
+   "published": "2026-12-11T16:36:52.000Z",
+   "sourceId": "yogajournal",
+   "source": "Yoga Journal",
+   "section": "mind",
+   "image": "https://cdn.yogajournal.com/wp-content/uploads/2026/12/Featured-Images-Updated-2026-12-11T113441.230.png?width=1200",
+   "categories": [
+    "Lifestyle",
+    "Archives",
+    "evergreen"
+   ],
+   "displayTitle": "This Psychologist Wrote the Book on Altered States of Consciousness—Literally",
+   "summary": "The man who wrote the book on altered states of consciousness now teaches that meditation and self-remembering are more effective than psychedelics in expanding our awareness.",
+   "topics": [
+    "Meditation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "d5ea3ab3d550",
+   "title": "Podcast Transcript December 11th, 2026— Miss Universe’s first mom, Bristol’s wetlands and more good news",
+   "link": "https://www.optimistdaily.com/2026/12/podcast-transcript-december-11th-2026-miss-universes-first-mom-bristols-wetlands-and-more-good-news/",
+   "published": "2026-12-11T16:30:31.000Z",
+   "sourceId": "optimist",
+   "source": "The Optimist Daily",
+   "section": "good",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/Podcast-Logo-3000-×-3000-px-2-15-1024x1024.png",
+   "categories": [
+    "Miscellaneous",
+    "Bristol wetland city",
+    "conflict styles",
+    "December supermoon",
+    "Geminid meteor shower",
+    "holiday family stress",
+    "holiday stress habits",
+    "Japan same-sex marriage",
+    "Jennifer Barreto",
+    "LA wildlife bridge",
+    "Mexico animal welfare",
+    "Miss Universe winner",
+    "P-22 mountain lion",
+    "positive news podcast",
+    "wildlife crossing",
+    "winter dog safety",
+    "winter houseplant care"
+   ],
+   "displayTitle": "Podcast Transcript December 11th, 2026— Miss Universe’s first mom, Bristol’s wetlands and more good news",
+   "summary": "Episode Description: Until 2023, mothers weren’t even allowed to enter Miss Universe. This year a married mom took the crown while her seven-year-old cheered backstage.",
+   "topics": [
+    "Animals",
+    "Environment",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ab04d4b65d11",
+   "title": "Rumors of Tunnels Under Hagia Sophia Circulated for Centuries. Archaeologists Are Uncovering a Sprawling Subterranean Network",
+   "link": "https://www.smithsonianmag.com/smart-news/rumors-of-tunnels-under-hagia-sophia-circulated-for-centuries-archaeologists-are-uncovering-a-sprawling-subterranean-network-180990021/",
+   "published": "2026-12-11T16:19:43.000Z",
+   "sourceId": "smithsonian",
+   "source": "Smithsonian Magazine",
+   "section": "calm",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/zn7vb6hjb4wviCS-WH2FmnpoJ74=/420x240/filters:focal(2696x1797:2697x1798)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cc/bf/ccbfa0d4-1656-4039-b7e2-f646927957d8/gettyimages-2305432368.jpg",
+   "categories": [],
+   "displayTitle": "Rumors of Tunnels Under Hagia Sophia Circulated for Centuries. Archaeologists Are Uncovering a Sprawling Subterranean Network",
+   "summary": "The Byzantine landmark in Turkey dates back 1,500 years, but some of the newly excavated passages may be older.",
+   "topics": [
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "d581804c6b2d",
+   "title": "What the great age of storytelling teaches us about reading for pleasure",
+   "link": "https://bigthink.com/books/the-great-age-of-storytelling/",
+   "published": "2026-12-11T15:30:00.000Z",
+   "sourceId": "bigthink",
+   "source": "Big Think",
+   "section": "mind",
+   "image": "https://bigthink.com/wp-content/uploads/2026/12/escapist-fiction-hand-drawn.jpg?quality=85&w=640",
+   "categories": [],
+   "displayTitle": "What the great age of storytelling teaches us about reading for pleasure",
+   "summary": "England’s Victorian era gave birth to some of the most famous novels ever written, from Charles Dickens’ Great Expectations (1861) to Emily Brontë’s Wuthering Heights (1847). It was an exciting time for readers, but the poet and literary critic Andrew Lang did not share in that excitement.",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "8605b2483109",
+   "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+   "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T15:11:21.000Z",
+   "sourceId": "bbc-world",
+   "source": "BBC World",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e8f6/live/7e670ce0-f544-11f1-9603-853cf5de6bc0.png",
+   "categories": [],
+   "displayTitle": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+   "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+   "topics": [
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "190563026d9f",
+   "title": "This Squid's Brain Goes Through an Explosive Growth Spurt After Hatching. How? Most New Nerve Cells Come From a Different Organ",
+   "link": "https://www.smithsonianmag.com/smart-news/this-squids-brain-goes-through-an-explosive-growth-spurt-after-hatching-how-most-new-nerve-cells-come-from-a-different-organ-180990018/",
+   "published": "2026-12-11T15:00:00.000Z",
+   "sourceId": "smithsonian",
+   "source": "Smithsonian Magazine",
+   "section": "calm",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/aeNKxg6Ts5DuMVLDsx5v5HVcHwc=/420x240/filters:focal(3600x2400:3601x2401)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/13/ee/13ee4939-6bd7-4a8d-8ad6-c1256c9c3958/squid-brain.jpg",
+   "categories": [],
+   "displayTitle": "This Squid's Brain Goes Through an Explosive Growth Spurt After Hatching. How? Most New Nerve Cells Come From a Different Organ",
+   "summary": "Scientists have long wondered how baby cephalopods' brains balloon so much so quickly.",
+   "topics": [
+    "Animals",
+    "Science"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "a08c6b365a30",
+   "title": "Indonesia elects new vice president as authorities probe alleged plot",
+   "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+   "published": "2026-12-11T13:55:39.000Z",
+   "sourceId": "npr",
+   "source": "NPR News",
+   "section": "calm",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7612x5075+0+0/resize/7612x5075!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F72%2Fcea1512f4d5bbf84240b6863ac32%2Fap26336363449840.jpg",
+   "categories": [],
+   "displayTitle": "Indonesia elects new vice president as authorities probe alleged plot",
+   "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "968109f28c6b",
+   "title": "Cannabis may be ruining your sleep without you even realizing it",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+   "published": "2026-12-11T13:44:59.000Z",
+   "sourceId": "sciencedaily",
+   "source": "ScienceDaily",
+   "section": "calm",
+   "image": null,
+   "categories": [],
+   "displayTitle": "Cannabis may be ruining your sleep without you even realizing it",
+   "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
+   "topics": [
+    "Science"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "6dc8e6c2e88d",
+   "title": "Researchers in Ethiopia Unearthed the Earliest Evidence of Human Ancestors Butchering an Elephant, 2.6 Million Years Ago",
+   "link": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+   "published": "2026-12-11T13:10:00.000Z",
+   "sourceId": "smithsonian",
+   "source": "Smithsonian Magazine",
+   "section": "calm",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/YhqpkHPM8N_yGCabSSy58izc9A8=/420x240/filters:focal(2016x1517:2017x1518)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/7a/81/7a81e4df-9726-4e60-9eb5-6c05591c9dbf/campisano_265.jpeg",
+   "categories": [],
+   "displayTitle": "Researchers in Ethiopia Unearthed the Earliest Evidence of Human Ancestors Butchering an Elephant, 2.6 Million Years Ago",
+   "summary": "Scientists found fossilized bones with cut marks, surrounded by hundreds of stone tools, as well as evidence that hominins may have competed with prehistoric crocodiles and hyenas for the bounty",
+   "topics": [
+    "Science",
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "061498843793",
+   "title": "UPS Driver Stops to Rescue Cat Trapped Upside Down in Thorn Bush, Despite Being Allergic to Cats",
+   "link": "https://www.sunnyskyz.com/good-news/6375/UPS-Driver-Stops-to-Rescue-Cat-Trapped-Upside-Down-in-Thorn-Bush-Despite-Being-Allergic-to-Cats",
+   "published": "2026-12-11T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/ups-driver-saves-cat-6b1be92b3dfd42.70101604.jpg",
+   "categories": [],
+   "displayTitle": "UPS Driver Stops to Rescue Cat Trapped Upside Down in Thorn Bush, Despite Being Allergic to Cats",
+   "summary": "",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "92e204dc8608",
+   "title": "AI beats humans at creative writing but has one surprising weakness",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+   "published": "2026-12-11T12:54:29.000Z",
+   "sourceId": "sciencedaily",
+   "source": "ScienceDaily",
+   "section": "calm",
+   "image": null,
+   "categories": [],
+   "displayTitle": "AI beats humans at creative writing but has one surprising weakness",
+   "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
+   "topics": [
+    "Science",
+    "Community",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "b95f0c82877b",
+   "title": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
+   "published": "2026-12-11T12:32:24.000Z",
+   "sourceId": "sciencedaily",
+   "source": "ScienceDaily",
+   "section": "calm",
+   "image": null,
+   "categories": [],
+   "displayTitle": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+   "summary": "Intermittent fasting completely reversed diabetes in mice, even when they continued eating a high-fat diet. University of Michigan researchers found that extended breaks between meals allowed stressed pancreatic cells to recover and improve their ability to store and release insulin.",
+   "topics": [
+    "Science"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "2d54dd9fe978",
+   "title": "A simple pill could dramatically improve recovery after a stroke",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+   "published": "2026-12-11T12:20:30.000Z",
+   "sourceId": "sciencedaily",
+   "source": "ScienceDaily",
+   "section": "calm",
+   "image": null,
+   "categories": [],
+   "displayTitle": "A simple pill could dramatically improve recovery after a stroke",
+   "summary": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.",
+   "topics": [
+    "Health"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ab91a10003c6",
+   "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
+   "link": "https://theconversation.com/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pillays-career-in-justice-295818",
+   "published": "2026-12-11T11:42:52.000Z",
+   "sourceId": "conversation",
+   "source": "The Conversation",
+   "section": "calm",
+   "image": "https://images.theconversation.com/files/777700/original/file-20261210-62-zc0ww3.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C6019%2C4012&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+   "categories": [],
+   "displayTitle": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
+   "summary": "10, 2026.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "d3ccf511cc7a",
+   "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T11:40:39.000Z",
+   "sourceId": "bbc-world",
+   "source": "BBC World",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
+   "categories": [],
+   "displayTitle": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+   "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "e90b85c7bfa9",
+   "title": "Jordan Peterson linked casual sex to dark personality traits – psychologists assess the claim",
+   "link": "https://theconversation.com/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-assess-the-claim-298544",
+   "published": "2026-12-11T11:36:35.000Z",
+   "sourceId": "conversation",
+   "source": "The Conversation",
+   "section": "calm",
+   "image": "https://images.theconversation.com/files/776920/original/file-20261208-62-2y00tb.jpg?ixlib=rb-4.1.1&amp;rect=364%2C0%2C4023%2C2680&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+   "categories": [],
+   "displayTitle": "Jordan Peterson linked casual sex to dark personality traits – psychologists assess the claim",
+   "summary": "Experts on dark personality traits give their perspective.",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ea196ac39a58",
+   "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+   "published": "2026-12-11T11:19:31.000Z",
+   "sourceId": "sciencedaily",
+   "source": "ScienceDaily",
+   "section": "calm",
+   "image": null,
+   "categories": [],
+   "displayTitle": "Earth may owe its existence to giant magnetic storms on dying stars",
+   "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy.",
+   "topics": [
+    "Space",
+    "Environment",
+    "Science"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "dc07ed168366",
+   "title": "Matrescence",
+   "link": "https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self",
+   "published": "2026-12-11T11:01:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/fc4f4ac9-9585-442c-9464-833ebcd2d369/matrescence-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "Matrescence",
+   "summary": "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche",
+   "topics": [
+    "Meditation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "375e212187cd",
+   "title": "The ride of his life",
+   "link": "https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride",
+   "published": "2026-12-11T11:00:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/c74235f9-f64f-446b-8b3d-30bb730712ed/main-cotty_psych-1-2.jpg?top=128&left=0&cropWidth=2448&cropHeight=1377&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "The ride of his life",
+   "summary": "The big wave surfer Andrew Cotton says you get one good ride and then it’s gone.",
+   "topics": [
+    "Meditation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "1868b6f8237f",
+   "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+   "link": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T09:28:48.000Z",
+   "sourceId": "bbc-sci",
+   "source": "BBC Science & Environment",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3c/live/441de9d0-f53c-11f1-9603-853cf5de6bc0.jpg",
+   "categories": [],
+   "displayTitle": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+   "summary": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
+   "topics": [
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "07ef0825c4ec",
+   "title": "How Himalayan Homes Stay Toasty Without Heaters",
+   "link": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+   "published": "2026-12-11T08:00:28.000Z",
+   "sourceId": "rtbc",
+   "source": "Reasons to be Cheerful",
+   "section": "good",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/The-southern-wall-of-a-PSH-building-Ray-is-building-Pic-courtesy-Shubham-Ray.jpeg",
+   "categories": [
+    "Cities + Towns",
+    "architecture",
+    "heat",
+    "india",
+    "solar",
+    "sustainability"
+   ],
+   "displayTitle": "How Himalayan Homes Stay Toasty Without Heaters",
+   "summary": "In Ladakh, where winter temperatures can plunge well below freezing, keeping a home warm costs time and money. It can mean hours spent gathering firewood and tending indoor fires — and living with the smoke they produce. But what if a house could stay cozy through the long Himalayan winter...",
+   "topics": [
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "1cfa78ac51ba",
+   "title": "Ask Ethan: Why did you join the US’s scientific brain drain?",
+   "link": "https://bigthink.com/starts-with-a-bang/why-join-us-brain-drain/",
+   "published": "2026-12-11T07:00:00.000Z",
+   "sourceId": "bigthink",
+   "source": "Big Think",
+   "section": "mind",
+   "image": "https://bigthink.com/wp-content/uploads/2025/08/HWO_EAC_Mirrors_Update_V001.00300_print.jpg?quality=85&w=640",
+   "categories": [],
+   "displayTitle": "Ask Ethan: Why did you join the US’s scientific brain drain?",
+   "summary": "Since the start of 2025, the United States has lost more scientists – both in terms of raw numbers and as a percentage of the overall workforce – than at any time in recorded history. This was clear just a few months into 2025 , and has accelerated in the time since.",
+   "topics": [
+    "Health"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "dca8e39fc925",
+   "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+   "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T06:02:24.000Z",
+   "sourceId": "bbc-sci",
+   "source": "BBC Science & Environment",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bc1/live/937bcdc0-f54c-11f1-a3b0-edb0cfb0b68a.jpg",
+   "categories": [],
+   "displayTitle": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+   "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+   "topics": [
+    "Science"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "78c9c63f3aa8",
+   "title": "After eight years in space, two spacecraft make history at Mercury",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+   "published": "2026-12-11T05:11:18.000Z",
+   "sourceId": "sciencedaily",
+   "source": "ScienceDaily",
+   "section": "calm",
+   "image": null,
+   "categories": [],
+   "displayTitle": "After eight years in space, two spacecraft make history at Mercury",
+   "summary": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury.",
+   "topics": [
+    "Space",
+    "Environment",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "a39141c8b72c",
+   "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
+   "published": "2026-12-11T02:08:24.000Z",
+   "sourceId": "sciencedaily",
+   "source": "ScienceDaily",
+   "section": "calm",
+   "image": null,
+   "categories": [],
+   "displayTitle": "A seemingly obvious way to reverse cognitive decline just failed a major test",
+   "summary": "Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial.",
+   "topics": [
+    "Health",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ed0753438a81",
+   "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
+   "published": "2026-12-11T00:59:55.000Z",
+   "sourceId": "sciencedaily",
+   "source": "ScienceDaily",
+   "section": "calm",
+   "image": null,
+   "categories": [],
+   "displayTitle": "This simple weekly habit is linked to up to 67% lower dementia risk",
+   "summary": "Preparing a home-cooked meal at least once a week was linked to a roughly 25% lower risk of dementia, with the reduction reaching 67% among older adults with limited cooking skills.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "5326eb9b9be6",
+   "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+   "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T00:42:04.000Z",
+   "sourceId": "bbc-world",
+   "source": "BBC World",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
+   "categories": [],
+   "displayTitle": "India-Bangladesh water treaty set to expire with no deal in sight",
+   "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "bdb3e9576aaa",
+   "title": "Dad Traverses 5,000 Miles for Charity Calendar Highlighting His Favorite Trash Bins",
+   "link": "https://nicenews.com/culture/dad-travels-5000-miles-trash-bin-charity-calendar/",
+   "published": "2026-12-11T00:15:00.000Z",
+   "sourceId": "nicenews",
+   "source": "Nice News",
+   "section": "good",
+   "image": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/dad-travels-500-1645214.jpg",
+   "categories": [
+    "Culture",
+    "Featured - Home Hero"
+   ],
+   "displayTitle": "Dad Traverses 5,000 Miles for Charity Calendar Highlighting His Favorite Trash Bins",
+   "summary": "The traditional advice for slowing down is to stop and smell the roses — but when was the last time you stopped to notice the public trash bins around you? If your answer is “never,” let us introduce you to Andy Bailey.",
+   "topics": [
+    "Community",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "5f6cd670e2d6",
+   "title": "470 votes to zero: Mexico passes its first national animal welfare law",
+   "link": "https://www.optimistdaily.com/2026/12/470-votes-to-zero-mexico-passes-its-first-national-animal-welfare-law/",
+   "published": "2026-12-11T00:00:39.000Z",
+   "sourceId": "optimist",
+   "source": "The Optimist Daily",
+   "section": "good",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/selective-focus-grey-piglet-standing-Depositphotos_221396858_S.jpg",
+   "categories": [
+    "Conservation",
+    "Environment",
+    "Evergreen",
+    "Global Development",
+    "Good Governance",
+    "Policy Making",
+    "Politics",
+    "Trending",
+    "agriculture",
+    "animal cruelty law",
+    "animal welfare",
+    "animals",
+    "animals as sentient beings",
+    "bullfighting Mexico",
+    "farm animal welfare",
+    "Humane World for Animals",
+    "Igualdad Animal",
+    "Latin America",
+    "Mexico",
+    "Mexico Congress animal law",
+    "policy"
+   ],
+   "displayTitle": "470 votes to zero: Mexico passes its first national animal welfare law",
+   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Mexico’s Chamber of Deputies voted 470 to zero, with two abstentions, on November 18 to pass the country’s first national animal welfare law. The Senate had approved the same text 115 to one on September 29.",
+   "topics": [
+    "Environment",
+    "Animals",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "114c2fc6e754",
+   "title": "Central heating is hard on houseplants. Here’s how to help them through",
+   "link": "https://www.optimistdaily.com/2026/12/central-heating-is-hard-on-houseplants-heres-how-to-help-them-through/",
+   "published": "2026-12-11T00:00:13.000Z",
+   "sourceId": "optimist",
+   "source": "The Optimist Daily",
+   "section": "good",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/bright-winter-garden-large-panoramic-Depositphotos_781627640_S.jpg",
+   "categories": [
+    "Evergreen",
+    "Homelife",
+    "Lifestyle",
+    "central heating and plants",
+    "garden",
+    "home",
+    "houseplant humidity",
+    "houseplants",
+    "indoor plants",
+    "overwatering houseplants",
+    "plant care tips",
+    "spider mites",
+    "Winter",
+    "winter houseplant care"
+   ],
+   "displayTitle": "Central heating is hard on houseplants. Here’s how to help them through",
+   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Crispy, dried-out houseplants usually creep up on you. The radiators click on for the season, the house finally feels cozy again, and a week or two later you notice your favorite fern looking a little sad. The tips are browning.",
+   "topics": [
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "5811042900cb",
+   "title": "The Freedom of Egolessness",
+   "link": "https://zenhabits.net/egolessness/",
+   "published": "2026-12-11T00:00:00.000Z",
+   "sourceId": "zenhabits",
+   "source": "Zen Habits",
+   "section": "mind",
+   "image": null,
+   "categories": [],
+   "displayTitle": "The Freedom of Egolessness",
+   "summary": "By Leo Babauta I’ve had thousands of coaching conversations with people over the last couple of decades … and there’s one central question that seems to be the biggest blocker: The question is: Am I good enough?",
+   "topics": [
+    "Relationships",
+    "Health"
+   ],
+   "readMinutes": 5
+  },
+  {
+   "id": "962562b3d9a3",
+   "title": "One small dog sparked an animal welfare movement in Brazil: ‘He was the city’s superhero’",
+   "link": "https://www.goodgoodgood.co/articles/brazil-i-brake-for-animals-campaign",
+   "published": "2026-12-10T22:13:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1b21b88ad80a4a4a4646d8_6b1b21b7412720d259745e72_brazil-i-brake-for-animals-campaign-featured.webp",
+   "categories": [],
+   "displayTitle": "One small dog sparked an animal welfare movement in Brazil: ‘He was the city’s superhero’",
+   "summary": "In the city of Marília, Brazil, tiny pup Pituco went on to inspire a comic book, a city park, and 15,000 bumper stickers.",
+   "topics": [
+    "Animals",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "6c60783a9d58",
+   "title": "Princess Diana's Iconic 'Revenge Dress' Sat in a Wooden Chest in Scotland for Decades. It Just Sold for a Record $7.2 Million at Auction",
+   "link": "https://www.smithsonianmag.com/smart-news/princess-dianas-iconic-revenge-dress-sat-in-a-wooden-chest-in-scotland-for-decades-it-just-sold-for-a-record-7-million-at-auction-180990019/",
+   "published": "2026-12-10T21:08:00.000Z",
+   "sourceId": "smithsonian",
+   "source": "Smithsonian Magazine",
+   "section": "calm",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/hekTWugP4WzCNxAfj9DxcQi7C5M=/420x240/filters:focal(3074x2050:3075x2051)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c1/3a/c13a7e89-bb22-4318-b8cf-2b0f515ca9b0/princess_dianas_revenge_dress_sothebys_new_york_luxury_week_-4f151bb365a2663402ddda57b4e505c6.jpg",
+   "categories": [],
+   "displayTitle": "Princess Diana's Iconic 'Revenge Dress' Sat in a Wooden Chest in Scotland for Decades. It Just Sold for a Record $7.2 Million at Auction",
+   "summary": "The black silk dress first made headlines as Diana's supposed response to her then-estranged husband's infidelity.",
+   "topics": [
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "2166c99d7428",
+   "title": "The planet that brought itself to life",
+   "link": "https://bigthink.com/series/the-big-think-interview/improbable-life-evolution/",
+   "published": "2026-12-10T20:56:20.000Z",
+   "sourceId": "bigthink",
+   "source": "Big Think",
+   "section": "mind",
+   "image": "https://bigthink.com/wp-content/uploads/2026/12/A1-Web-WIL02-2.jpg?quality=85&w=640",
+   "categories": [],
+   "displayTitle": "The planet that brought itself to life",
+   "summary": "In the early 1950s, Stanley Miller filled a flask with gases, ran electric sparks through it for a week, and found amino acids. Most runs of that kind of experiment end up as tar instead. In this film, scientists trace how a planet with no biology became one full of it.",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 3
+  },
+  {
+   "id": "11aba60e4b2c",
+   "title": "El Niño Has Been Sending Sea-Level Raising Kelvin Waves to California's Coast—and Another One Might Arrive Next Week",
+   "link": "https://www.smithsonianmag.com/smart-news/el-nino-has-been-sending-sea-level-raising-kelvin-waves-to-californias-coast-and-another-one-might-arrive-next-week-180990017/",
+   "published": "2026-12-10T19:45:14.000Z",
+   "sourceId": "smithsonian",
+   "source": "Smithsonian Magazine",
+   "section": "calm",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/iVbP2rVD6x4NLQO3xbUI3kr4qPA=/420x240/filters:focal(2973x2067:2974x2068)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/43/9b/439b8bfc-6de0-45ff-8d94-fae231348094/kelvin-wave.jpg",
+   "categories": [],
+   "displayTitle": "El Niño Has Been Sending Sea-Level Raising Kelvin Waves to California's Coast—and Another One Might Arrive Next Week",
+   "summary": "The Golden State has had a rough autumn season, with record-breaking high tides causing damage along its coastline.",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "c0644b62d3ff",
+   "title": "Do babies know how to sleep? Or do we need to teach them?",
+   "link": "https://theconversation.com/do-babies-know-how-to-sleep-or-do-we-need-to-teach-them-292463",
+   "published": "2026-12-10T19:06:21.000Z",
+   "sourceId": "conversation",
+   "source": "The Conversation",
+   "section": "calm",
+   "image": "https://images.theconversation.com/files/776394/original/file-20261205-62-4a80ev.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C1279%2C852&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+   "categories": [],
+   "displayTitle": "Do babies know how to sleep? Or do we need to teach them?",
+   "summary": "Babies are primed to sleep. So why are so many new parents sleep deprived? And is sleep training the answer?",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "2ea9a5cd3117",
+   "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+   "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T18:01:01.000Z",
+   "sourceId": "bbc-world",
+   "source": "BBC World",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/127b/live/d3143f90-f4ba-11f1-adce-d13ac0b54061.jpg",
+   "categories": [],
+   "displayTitle": "Canada has been quietly building its first ever foreign spy service, Carney says",
+   "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "994918e5fd7b",
+   "title": "These children’s hospitals have something unexpected: Radio stations run by kids",
+   "link": "https://www.goodgoodgood.co/articles/mckenna-grace-hunger-games-childrens-hospital",
+   "published": "2026-12-10T17:57:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1ae53058ca3b7e910a8a9d_6b1ae52f9843e9d5b6a05168_mckenna-grace-hunger-games-childrens-hospital-featured.webp",
+   "categories": [],
+   "displayTitle": "These children’s hospitals have something unexpected: Radio stations run by kids",
+   "summary": "It’s part of the foundation’s Give Happiness Campaign, which has worked with stars like Jack Black, Tony Goldwyn, and Steve Burns.",
+   "topics": [
+    "Space",
+    "Health"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ae7c88df868c",
+   "title": "4 Yoga Poses You Didn’t Realize Were Backbends",
+   "link": "https://www.yogajournal.com/practice/subtle-backbends/",
+   "published": "2026-12-10T17:18:38.000Z",
+   "sourceId": "yogajournal",
+   "source": "Yoga Journal",
+   "section": "mind",
+   "image": "https://cdn.yogajournal.com/wp-content/uploads/2026/12/Featured-Images-Updated-2026-12-10T121503.300.png?width=1200",
+   "categories": [
+    "Practice Yoga",
+    "evergreen"
+   ],
+   "displayTitle": "4 Yoga Poses You Didn’t Realize Were Backbends",
+   "summary": "Backbending doesn't have to be intense.",
+   "topics": [
+    "Yoga"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "b704c7bb1794",
+   "title": "Schumer’s retirement and AOC’s decision.",
+   "link": "https://www.readtangle.com/schumers-retires-aoc-runs/",
+   "published": "2026-12-10T16:50:00.000Z",
+   "sourceId": "tangle",
+   "source": "Tangle (balanced politics)",
+   "section": "calm",
+   "image": "https://storage.ghost.io/c/4a/93/4a939b47-6a19-4b38-a13c-89d5a0f0d6dd/content/images/2026/12/SchumerAOC.png",
+   "categories": [
+    "Senate",
+    "U.S. Senate",
+    "Chuck Schumer",
+    "Alexandria Ocasio-Cortez",
+    "AOC",
+    "2028 elections",
+    "New York",
+    "New York state",
+    "Democratic Party",
+    "2026 midterms",
+    "Staff concurrence",
+    "Stock trading",
+    "24/7 stock trading"
+   ],
+   "displayTitle": "Schumer’s retirement and AOC’s decision.",
+   "summary": "Plus, a change allows for 23/5 stock trading.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "8794085b8613",
+   "title": "The Real Reason AOC Just Skipped the 2028 Presidential Race",
+   "link": "https://www.readtangle.com/the-real-reason-aoc-just-skipped-the-2028-presidential-race/",
+   "published": "2026-12-10T16:18:10.000Z",
+   "sourceId": "tangle",
+   "source": "Tangle (balanced politics)",
+   "section": "calm",
+   "image": "https://i.ytimg.com/vi/f8GSUqbpZpQ/hqdefault.jpg",
+   "categories": [],
+   "displayTitle": "The Real Reason AOC Just Skipped the 2028 Presidential Race",
+   "summary": "AOC is running for Senate, not president. Who carries the progressive banner in 2028?",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "b0e877413f6f",
+   "title": "Nobel laureate Francis Halzen on turning Antarctic ice into a cosmic telescope",
+   "link": "https://theconversation.com/nobel-laureate-francis-halzen-on-turning-antarctic-ice-into-a-cosmic-telescope-298629",
+   "published": "2026-12-10T16:00:39.000Z",
+   "sourceId": "conversation",
+   "source": "The Conversation",
+   "section": "calm",
+   "image": "https://images.theconversation.com/files/777256/original/file-20261209-62-7bzihm.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+   "categories": [],
+   "displayTitle": "Nobel laureate Francis Halzen on turning Antarctic ice into a cosmic telescope",
+   "summary": "Francis Halzen tells The Conversation Weekly podcast about the challenges of building the IceCube Neutrino Observatory at the South Pole.",
+   "topics": [
+    "Space"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "11d6693b1a40",
+   "title": "Montana’s Speedy New Path to In-Demand Jobs",
+   "link": "https://reasonstobecheerful.world/montana-college-microcredentials/",
+   "published": "2026-12-10T15:53:44.000Z",
+   "sourceId": "rtbc",
+   "source": "Reasons to be Cheerful",
+   "section": "good",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/HE-montana-workforce-training-1-1.jpg",
+   "categories": [
+    "Education",
+    "careers",
+    "health care",
+    "higher education",
+    "job training",
+    "rural"
+   ],
+   "displayTitle": "Montana’s Speedy New Path to In-Demand Jobs",
+   "summary": "This story was produced by The Hechinger Report, a nonprofit, nonpartisan news outlet focused on education. Shayna McCann felt trapped.",
+   "topics": [
+    "Health"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "0268426d8cbb",
+   "title": "Electric vehicles are now outselling gasoline cars in Europe",
+   "link": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe",
+   "published": "2026-12-10T15:29:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1ac31aedaf3a7db50c9544_6b1ac317ac2dea16374a45c3_electric-vehicles-outselling-gas-europe-featured.jpeg",
+   "categories": [],
+   "displayTitle": "Electric vehicles are now outselling gasoline cars in Europe",
+   "summary": "The European Union has quietly crossed a threshold in its transition away from petrol: More people bought fully electric cars than gasoline-only ones in the past year.",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ae2147728c74",
+   "title": "Thanks to Megadeth drummer, a heavy metal song is set to save nearly 13,500 acres of forest and wildlife in California",
+   "link": "https://www.goodgoodgood.co/articles/megadeth-savage-lands-nonprofit-new-song",
+   "published": "2026-12-10T15:29:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1ac052e0261a0d47d11084_6b1ac0504b2683d19e3f60ed_megadeth-savage-lands-nonprofit-new-song-featured.webp",
+   "categories": [],
+   "displayTitle": "Thanks to Megadeth drummer, a heavy metal song is set to save nearly 13,500 acres of forest and wildlife in California",
+   "summary": "Savage Lands’ latest song, “Blind Architects,” is now available to stream.",
+   "topics": [
+    "Environment",
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "8b19a7d8232f",
+   "title": "Trump’s Miami G20 is changing who gets a seat at the table – and on what terms",
+   "link": "https://theconversation.com/trumps-miami-g20-is-changing-who-gets-a-seat-at-the-table-and-on-what-terms-298290",
+   "published": "2026-12-10T14:53:39.000Z",
+   "sourceId": "conversation",
+   "source": "The Conversation",
+   "section": "calm",
+   "image": "https://counter.theconversation.com/content/298290/count.gif",
+   "categories": [],
+   "displayTitle": "Trump’s Miami G20 is changing who gets a seat at the table – and on what terms",
+   "summary": "Ukraine and South Africa won’t be there this year. Nor will the UN, IMF or World Bank.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ef44f893a65e",
+   "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+   "published": "2026-12-10T13:30:51.000Z",
+   "sourceId": "sciencedaily",
+   "source": "ScienceDaily",
+   "section": "calm",
+   "image": null,
+   "categories": [],
+   "displayTitle": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+   "summary": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust.",
+   "topics": [
+    "Science",
+    "Environment",
+    "Health"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "fdf080c4d339",
+   "title": "Two Delivery Drivers Discovered a Bedridden Woman Living Alone. What They Did Next Changed Her Life",
+   "link": "https://www.sunnyskyz.com/good-news/6374/Two-Delivery-Drivers-Discovered-a-Bedridden-Woman-Living-Alone-What-They-Did-Next-Changed-Her-Life",
+   "published": "2026-12-10T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/good-news-Ch-L-6b1a9b67a4fc84.51970680.webp",
+   "categories": [],
+   "displayTitle": "Two Delivery Drivers Discovered a Bedridden Woman Living Alone. What They Did Next Changed Her Life",
+   "summary": "",
+   "topics": [
+    "Science"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "be0a968c44ec",
+   "title": "13-Minute Reclined Yoga for Days When You Just Can’t",
+   "link": "https://www.yogajournal.com/practice/relaxing-yoga-reclined/",
+   "published": "2026-12-10T12:57:04.000Z",
+   "sourceId": "yogajournal",
+   "source": "Yoga Journal",
+   "section": "mind",
+   "image": "https://cdn.yogajournal.com/wp-content/uploads/2026/12/relaxing-yoga-legs-up-the-wall-01.png?width=1200",
+   "categories": [
+    "Practice Yoga"
+   ],
+   "displayTitle": "13-Minute Reclined Yoga for Days When You Just Can’t",
+   "summary": "Some of the most relaxing yoga practices are also the simplest. This fully reclined flow is ideal for moments when you really need a break.",
+   "topics": [
+    "Yoga"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "d572b9956e7c",
+   "title": "Let’s teach our kids to win.",
+   "link": "https://www.readtangle.com/teach-our-kids-to-win/",
+   "published": "2026-12-10T12:55:00.000Z",
+   "sourceId": "tangle",
+   "source": "Tangle (balanced politics)",
+   "section": "calm",
+   "image": "https://images.unsplash.com/photo-1528024719646-5360a944bd74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDExfHx5b3V0aCUyMHNwb3J0c3xlbnwwfHx8fDE3OTY5MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=2000",
+   "categories": [
+    "A Grain of Saul",
+    "Culture",
+    "Parenting",
+    "Participation trophies",
+    "youth sports"
+   ],
+   "displayTitle": "Let’s teach our kids to win.",
+   "summary": "Society’s view of competition is changing.",
+   "topics": [
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "2348a28aa42d",
+   "title": "This 12-Minute Yoga Flow Lets You Choose Your Favorite Ways to Move",
+   "link": "https://www.yogajournal.com/practice/sun-salutation-yoga-practice/",
+   "published": "2026-12-10T12:37:45.000Z",
+   "sourceId": "yogajournal",
+   "source": "Yoga Journal",
+   "section": "mind",
+   "image": "https://cdn.yogajournal.com/wp-content/uploads/2026/12/16-1.png?width=1200",
+   "categories": [
+    "Practice Yoga",
+    "evergreen"
+   ],
+   "displayTitle": "This 12-Minute Yoga Flow Lets You Choose Your Favorite Ways to Move",
+   "summary": "You set the tone for this practice.",
+   "topics": [
+    "Yoga"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "5988b1487020",
+   "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+   "published": "2026-12-10T12:14:59.000Z",
+   "sourceId": "sciencedaily",
+   "source": "ScienceDaily",
+   "section": "calm",
+   "image": null,
+   "categories": [],
+   "displayTitle": "Our obsession with perfect sleep may be what’s keeping us awake",
+   "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep.",
+   "topics": [
+    "Science",
+    "Health",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "123be7eb6a4b",
+   "title": "Second terminal to reopen at Holyhead Port in the new year",
+   "link": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T12:09:06.000Z",
+   "sourceId": "bbc-sci",
+   "source": "BBC Science & Environment",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/138d/live/8d48d410-f499-11f1-a11e-7d1d67700488.jpg",
+   "categories": [],
+   "displayTitle": "Second terminal to reopen at Holyhead Port in the new year",
+   "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
+   "topics": [
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "280200eab3d0",
+   "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+   "published": "2026-12-10T12:01:33.000Z",
+   "sourceId": "sciencedaily",
+   "source": "ScienceDaily",
+   "section": "calm",
+   "image": null,
+   "categories": [],
+   "displayTitle": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+   "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter.",
+   "topics": [
+    "Space"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "de1cdc0e5d95",
+   "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T11:22:42.000Z",
+   "sourceId": "bbc-sci",
+   "source": "BBC Science & Environment",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d2f/live/6a0eb340-f4f1-11f1-a11e-7d1d67700488.jpg",
+   "categories": [],
+   "displayTitle": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+   "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
+   "topics": [
+    "Environment",
+    "Science"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ba6ad849b302",
+   "title": "Tax rebates to help councils clear up illegal waste sites",
+   "link": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T11:10:54.000Z",
+   "sourceId": "bbc-sci",
+   "source": "BBC Science & Environment",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502c/live/91803f30-f478-11f1-a84a-317f12e8f123.jpg",
+   "categories": [],
+   "displayTitle": "Tax rebates to help councils clear up illegal waste sites",
+   "summary": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "7276355c8b51",
+   "title": "How to find your way through a cancer diagnosis",
+   "link": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
+   "published": "2026-12-10T11:00:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/7fc9adc0-c71c-4a7e-9bc9-6c4970adf753/sz-compagnons-rnmrwtby_nu-unsplash.jpg?top=100&left=0&cropWidth=1920&cropHeight=1080&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "How to find your way through a cancer diagnosis",
+   "summary": "Amid the shock and uncertainty, there are ways you can steady yourself and support those close to you - by Jane Clark Read on Psyche",
+   "topics": [
+    "Health"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ef43dbe594f2",
+   "title": "How to build a team of impact players",
+   "link": "https://bigthink.com/plus/how-to-build-a-team-of-impact-players/",
+   "published": "2026-12-10T10:59:42.000Z",
+   "sourceId": "bigthink",
+   "source": "Big Think",
+   "section": "mind",
+   "image": "https://bigthink.com/wp-content/uploads/2026/12/liz-wiseman2.png?quality=80&w=640",
+   "categories": [],
+   "displayTitle": "How to build a team of impact players",
+   "summary": "KEY TAKEAWAYS Impact players don’t just perform well individually, they raise the performance of the whole team Build conditions where impact players can thrive; creating clear expectations and a safe environment helps people lead, adapt, and step outside rigid job boundaries Hire for mindset, not…",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "660c47b21418",
+   "title": "Elephants join search for Indian tiger on the loose for six days",
+   "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T09:53:36.000Z",
+   "sourceId": "bbc-sci",
+   "source": "BBC Science & Environment",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a39/live/5746a950-f46c-11f1-a84a-317f12e8f123.jpg",
+   "categories": [],
+   "displayTitle": "Elephants join search for Indian tiger on the loose for six days",
+   "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+   "topics": [
+    "Animals",
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "46fd655c1f10",
+   "title": "The big problem of dark energy’s tiny, non-zero value",
+   "link": "https://bigthink.com/starts-with-a-bang/big-problem-dark-energy/",
+   "published": "2026-12-10T07:00:00.000Z",
+   "sourceId": "bigthink",
+   "source": "Big Think",
+   "section": "mind",
+   "image": "https://bigthink.com/wp-content/uploads/2023/03/AllUlimits.jpg?quality=85&w=640",
+   "categories": [
+    "Space & Astrophysics"
+   ],
+   "displayTitle": "The big problem of dark energy’s tiny, non-zero value",
+   "summary": "” For a long time, the answer seemed obvious: matter and radiation. We observe them in great abundances, everywhere and at all times throughout our cosmic history.",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "40eb74e37fef",
+   "title": "The next big weight-loss drug is already raising unexpected safety questions",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+   "published": "2026-12-10T04:49:17.000Z",
+   "sourceId": "sciencedaily",
+   "source": "ScienceDaily",
+   "section": "calm",
+   "image": null,
+   "categories": [],
+   "displayTitle": "The next big weight-loss drug is already raising unexpected safety questions",
+   "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market.",
+   "topics": [
+    "Science",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "19a460ba8dac",
+   "title": "Scientists discover a hidden switch that could shut down arthritis pain",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209060255.htm",
+   "published": "2026-12-10T02:39:21.000Z",
+   "sourceId": "sciencedaily",
+   "source": "ScienceDaily",
+   "section": "calm",
+   "image": null,
+   "categories": [],
+   "displayTitle": "Scientists discover a hidden switch that could shut down arthritis pain",
+   "summary": "Scientists have discovered that a protein responsible for sensing harmless warmth also acts as a powerful switch for chronic pain.",
+   "topics": [
+    "Science",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "f2cacb4b86f9",
+   "title": "Look Before You Leap? Hilarious Photo of Squirrel Surprising Owlet Wins 2026 Comedy Wildlife Awards — See the Other Shots",
+   "link": "https://nicenews.com/environment/comedy-wildlife-awards-2026/",
+   "published": "2026-12-10T00:30:00.000Z",
+   "sourceId": "nicenews",
+   "source": "Nice News",
+   "section": "good",
+   "image": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/2.-THINKTANK-BIRD-CATEGORY-WINNER_Jan-Wittmer_Angry-Bird.jpg",
+   "categories": [
+    "Environment"
+   ],
+   "displayTitle": "Look Before You Leap? Hilarious Photo of Squirrel Surprising Owlet Wins 2026 Comedy Wildlife Awards — See the Other Shots",
+   "summary": "It’d be fair to assume that after looking through thousands of funny animal photos, the judges of the Nikon Comedy Wildlife Awards might be a touch desensitized to the humor they assess. So when an image makes them really roar, it’s sure to rise up the ranks.",
+   "topics": [
+    "Animals",
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ae1f2a80d64b",
+   "title": "Why this super El Niño is raising new questions about our changing climate",
+   "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T00:27:23.000Z",
+   "sourceId": "bbc-sci",
+   "source": "BBC Science & Environment",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa3/live/e2ee8240-f3e8-11f1-8195-9b194497d3ab.jpg",
+   "categories": [],
+   "displayTitle": "Why this super El Niño is raising new questions about our changing climate",
+   "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+   "topics": [
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "97d7e83c2041",
+   "title": "5 small habits that keep holiday stress in check",
+   "link": "https://www.optimistdaily.com/2026/12/5-small-habits-that-keep-holiday-stress-in-check/",
+   "published": "2026-12-10T00:00:48.000Z",
+   "sourceId": "optimist",
+   "source": "The Optimist Daily",
+   "section": "good",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/young-man-sits-table-warm-Depositphotos_757732038_S.jpg",
+   "categories": [
+    "Evergreen",
+    "Health",
+    "Homelife",
+    "Lifestyle",
+    "Mental Health",
+    "daily routine",
+    "holiday stress management",
+    "holiday wellness",
+    "Holidays",
+    "managing stress",
+    "Mental health",
+    "mental health tips",
+    "morning routine",
+    "Self-care",
+    "self-care during the holidays",
+    "Wellness"
+   ],
+   "displayTitle": "5 small habits that keep holiday stress in check",
+   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM The holidays have an odd way of upending the very habits that keep us steady the rest of the year.",
+   "topics": [
+    "Health",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "f78060c5df4b",
+   "title": "Why Bristol is turning rooftops, streets and harbors into wetlands",
+   "link": "https://www.optimistdaily.com/2026/12/why-bristol-is-turning-rooftops-streets-and-harbors-into-wetlands/",
+   "published": "2026-12-10T00:00:17.000Z",
+   "sourceId": "optimist",
+   "source": "The Optimist Daily",
+   "section": "good",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/bristol-Depositphotos_4464312_S.jpg",
+   "categories": [
+    "Climate Action",
+    "Conservation",
+    "Design",
+    "Environment",
+    "Evergreen",
+    "Science",
+    "Sustainable Urban Development",
+    "Technology",
+    "Trending",
+    "biodiversity",
+    "Bristol wetland city",
+    "cities",
+    "Climate resilience",
+    "environment",
+    "Flood Prevention",
+    "Nature-based solutions",
+    "rain gardens",
+    "Ramsar Convention",
+    "United Kingdom",
+    "urban biodiversity",
+    "urban wetlands",
+    "water",
+    "Wildfowl & Wetlands Trust"
+   ],
+   "displayTitle": "Why Bristol is turning rooftops, streets and harbors into wetlands",
+   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Cities have spent the better part of two centuries trying to get rid of rain. Water hits a roof or a road, slides into a drain and is hurried away as fast as the pipes allow, until a heavy storm overwhelms them and sewage spills into rivers.",
+   "topics": [
+    "Environment",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "32640cf685b6",
+   "title": "One Year After The Bondi Attack: The Kitchen Showing Us What's Possible",
+   "link": "https://substack.fixthenews.com/p/one-year-after-the-bondi-attack-the-517963c0",
+   "published": "2026-12-09T23:54:34.000Z",
+   "sourceId": "fixthenews",
+   "source": "Fix The News",
+   "section": "good",
+   "image": null,
+   "categories": [],
+   "displayTitle": "One Year After The Bondi Attack: The Kitchen Showing Us What's Possible",
+   "summary": "In the days following the Bondi Beach shootings on 14th December 2025, a completely different story was unfolding just up the road. Our Big Kitchen, a community kitchen rooted in the Orthodox Jewish community but open to everyone, was inundated with people from all walks of life.",
+   "topics": [
+    "Community",
+    "Science",
+    "Environment"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "1b3da60fbc66",
+   "title": "What Mindfulness Can Teach Us About Using AI Wisely",
+   "link": "https://www.mindful.org/what-mindfulness-can-teach-us-about-using-ai-wisely/",
+   "published": "2026-12-09T22:38:03.000Z",
+   "sourceId": "mindful",
+   "source": "Mindful",
+   "section": "mind",
+   "image": null,
+   "categories": [
+    "Research & Science",
+    "AI",
+    "Education",
+    "Technology"
+   ],
+   "displayTitle": "What Mindfulness Can Teach Us About Using AI Wisely",
+   "summary": "As artificial intelligence reshapes how we learn and think, contemplative practices may help us cultivate the human capacities that matter most.",
+   "topics": [
+    "Meditation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "1e383d89bae4",
+   "title": "Lara Grant: A Meditation to Come Home to Yourself",
+   "link": "https://www.mindful.org/lara-grant-a-meditation-to-come-home-to-yourself/",
+   "published": "2026-12-09T17:14:37.000Z",
+   "sourceId": "mindful",
+   "source": "Mindful",
+   "section": "mind",
+   "image": null,
+   "categories": [
+    "Podcasts & Audio",
+    "Guided Meditation"
+   ],
+   "displayTitle": "Lara Grant: A Meditation to Come Home to Yourself",
+   "summary": "If the holiday season has you feeling stressed, overwhelmed, or lonely, try this grounding guided practice for reconnecting with the safety, love, and support that already live within you.",
+   "topics": [
+    "Meditation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "e1b5c369a9fe",
+   "title": "How to Show Up Intentionally and Lovingly in Difficult Situations",
+   "link": "https://www.mindful.org/how-to-show-up-intentionally-and-lovingly-in-difficult-situations/",
+   "published": "2026-12-09T16:57:50.000Z",
+   "sourceId": "mindful",
+   "source": "Mindful",
+   "section": "mind",
+   "image": null,
+   "categories": [
+    "Expert Interviews",
+    "Learn",
+    "Mindfulness For",
+    "Relationships"
+   ],
+   "displayTitle": "How to Show Up Intentionally and Lovingly in Difficult Situations",
+   "summary": "Shalini Bahl-Milne shares three mindful steps that empower us to be present and act with integrity and joyfulness.",
+   "topics": [
+    "Meditation",
+    "Relationships",
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "afc36c8b62df",
+   "title": "Elephant grave offers rare glimpse into life of early humans",
+   "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-09T16:15:16.000Z",
+   "sourceId": "bbc-sci",
+   "source": "BBC Science & Environment",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/675b/live/80ed8370-f401-11f1-8195-9b194497d3ab.jpg",
+   "categories": [],
+   "displayTitle": "Elephant grave offers rare glimpse into life of early humans",
+   "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "3608c93b6056",
+   "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior",
+   "link": "https://theconversation.com/ancient-human-relatives-butchered-a-giant-elephant-2-6-million-years-ago-archaeological-site-provides-unprecedented-snapshot-of-hominin-behavior-297489",
+   "published": "2026-12-09T16:01:19.000Z",
+   "sourceId": "conversation",
+   "source": "The Conversation",
+   "section": "calm",
+   "image": "https://images.theconversation.com/files/776771/original/file-20261207-122-6d2z89.jpg?ixlib=rb-4.1.1&amp;rect=0%2C333%2C4000%2C2666&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+   "categories": [],
+   "displayTitle": "Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior",
+   "summary": "6 million years ago.",
+   "topics": [
+    "Science",
+    "Animals",
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "6d5531d613ae",
+   "title": "How music rewires your brain — and potentially helps it heal",
+   "link": "https://bigthink.com/books/how-music-rewires-your-brain/",
+   "published": "2026-12-09T15:30:00.000Z",
+   "sourceId": "bigthink",
+   "source": "Big Think",
+   "section": "mind",
+   "image": "https://bigthink.com/wp-content/uploads/2026/12/brain-at-twilight_excerpt.jpg?quality=85&w=640",
+   "categories": [],
+   "displayTitle": "How music rewires your brain — and potentially helps it heal",
+   "summary": "It was the middle of the night when Amir’s mother got the call feared by parents everywhere: “Your son is in the emergency room. There has been a car accident. ” As a parent myself, I cannot fathom how I would respond to such a call.",
+   "topics": [
+    "Meditation",
+    "Relationships",
+    "Happiness"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "13f2ecc27cd6",
+   "title": "What We’re Reading: Can We End Factory Farming?",
+   "link": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
+   "published": "2026-12-09T14:50:35.000Z",
+   "sourceId": "rtbc",
+   "source": "Reasons to be Cheerful",
+   "section": "good",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2024/03/NEW-YORK-TIMES-LOGO.png",
+   "categories": [
+    "What We're Reading",
+    "aging",
+    "agriculture",
+    "animal rights",
+    "animals",
+    "elder care",
+    "homelessness"
+   ],
+   "displayTitle": "What We’re Reading: Can We End Factory Farming?",
+   "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. world and we just might feature it here. Free range If most Americans already find factory farming conditions unacceptable, what will it take to change the system? In a recent...",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "8271d9448dae",
+   "title": "Our Favorite Books of 2026",
+   "link": "https://greatergood.berkeley.edu/article/item/our_favorite_books_of_2026",
+   "published": "2026-12-09T14:38:00.000Z",
+   "sourceId": "greatergood",
+   "source": "Greater Good Magazine (UC Berkeley)",
+   "section": "mind",
+   "image": null,
+   "categories": [],
+   "displayTitle": "Our Favorite Books of 2026",
+   "summary": "Every year, our staff picks some of our favorite books on the science of a meaningful life to highlight for our readers. These books range widely in focus, but they speak to ways of living better by addressing our personal well-being while addressing the challenges of our time.",
+   "topics": [
+    "Habits",
+    "Happiness",
+    "Relationships"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "b46f06980957",
+   "title": "AI plushies: Naughty and unnecessary or a nice way of encouraging language use? A comics journalist explores the research",
+   "link": "https://theconversation.com/ai-plushies-naughty-and-unnecessary-or-a-nice-way-of-encouraging-language-use-a-comics-journalist-explores-the-research-297575",
+   "published": "2026-12-09T13:13:14.000Z",
+   "sourceId": "conversation",
+   "source": "The Conversation",
+   "section": "calm",
+   "image": "https://images.theconversation.com/files/777103/original/file-20261208-63-lycocn.jpg?ixlib=rb-4.1.1&amp;rect=0%2C221%2C1920%2C1280&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+   "categories": [],
+   "displayTitle": "AI plushies: Naughty and unnecessary or a nice way of encouraging language use? A comics journalist explores the research",
+   "summary": "A comics journalist teams up with an education scholar to explain research showing risks and benefits of AI-enabled chatbot toys.",
+   "topics": [
+    "Science",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "6780cbbf41ba",
+   "title": "Delivery Driver Stops to Sing Christmas Carol on Familyand#039;s Doorbell Camera",
+   "link": "https://www.sunnyskyz.com/good-news/6373/Delivery-Driver-Stops-to-Sing-Christmas-Carol-on-Familyand-039-s-Doorbell-Camera",
+   "published": "2026-12-09T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/amazon-driver-sings-christmas-song-ring-camera-6b195e4dda5666.20043414.jpg",
+   "categories": [],
+   "displayTitle": "Delivery Driver Stops to Sing Christmas Carol on Familyand#039;s Doorbell Camera",
+   "summary": "",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "94c1016632a9",
+   "title": "Yoga Is More Popular Than Ever. You’re Just Calling It Something Else.",
+   "link": "https://www.yogajournal.com/lifestyle/yoga-is-more-popular-than-ever/",
+   "published": "2026-12-09T12:55:03.000Z",
+   "sourceId": "yogajournal",
+   "source": "Yoga Journal",
+   "section": "mind",
+   "image": "https://cdn.yogajournal.com/wp-content/uploads/2026/12/yoga_canva.png?width=1200",
+   "categories": [
+    "Lifestyle"
+   ],
+   "displayTitle": "Yoga Is More Popular Than Ever. You’re Just Calling It Something Else.",
+   "summary": "\" You might have also noticed a rise in breathwork and \"slow, gentle\" movement.",
+   "topics": [
+    "Meditation",
+    "Yoga"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "b97050a56ead",
+   "title": "13 Yoga Poses to Prepare Your Body for Lotus",
+   "link": "https://www.yogajournal.com/practice/how-to-prepare-for-lotus-pose/",
+   "published": "2026-12-09T12:53:40.000Z",
+   "sourceId": "yogajournal",
+   "source": "Yoga Journal",
+   "section": "mind",
+   "image": "https://cdn.yogajournal.com/wp-content/uploads/2026/12/Featured-Images-Updated-2026-12-08T205447.116.png?width=1200",
+   "categories": [
+    "Practice Yoga",
+    "Archives",
+    "evergreen"
+   ],
+   "displayTitle": "13 Yoga Poses to Prepare Your Body for Lotus",
+   "summary": "Lotus Pose may be an iconic yoga shape, but that doesn't mean accessing it is easy. These poses can help you prepare.",
+   "topics": [
+    "Yoga"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "d9a8e8a907b5",
+   "title": "Tiny footprints lead to new nests of the elusive dormouse",
+   "link": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-09T11:25:28.000Z",
+   "sourceId": "bbc-sci",
+   "source": "BBC Science & Environment",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51b6/live/28966730-f3bd-11f1-a094-5fdc692f3e33.jpg",
+   "categories": [],
+   "displayTitle": "Tiny footprints lead to new nests of the elusive dormouse",
+   "summary": "More than 30 volunteers spent six months on the Gower Peninsula looking for signs of the fluffy creature.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "58fce21d6f7e",
+   "title": "Karl Ove Knausgård: writing for myself",
+   "link": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
+   "published": "2026-12-09T11:01:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/c27861c2-441e-4000-b58b-13342aff0a68/karl-ove-knausgard-writing-for-myself-landscape-1-v2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "Karl Ove Knausgård: writing for myself",
+   "summary": "‘The rule is go where it burns’: how Karl Ove Knausgård mined his vulnerabilities to write, and how it set him free - Video by BBC Global Watch on Psyche",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "259a27b74a2a",
+   "title": "What an ancient Chinese parable tells us about caring well",
+   "link": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+   "published": "2026-12-09T11:00:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/19c6891e-beda-4af6-96d2-74ebcae6544a/final-dp-16225-003.jpg?top=134&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "What an ancient Chinese parable tells us about caring well",
+   "summary": "From infants to animals, many of those we care for can’t tell us what they need.",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "586e84070869",
+   "title": "5 science lessons and future hopes from Roman’s first images",
+   "link": "https://bigthink.com/starts-with-a-bang/5-science-lessons-future-hopes-roman-images/",
+   "published": "2026-12-09T07:00:00.000Z",
+   "sourceId": "bigthink",
+   "source": "Big Think",
+   "section": "mind",
+   "image": "https://bigthink.com/wp-content/uploads/2026/12/coverroman.jpg?quality=85&w=640",
+   "categories": [],
+   "displayTitle": "5 science lessons and future hopes from Roman’s first images",
+   "summary": "Back in 1990, the Hubble Space Telescope launched: the premier flagship mission of NASA, and an observatory that would go on to revolutionize our view of the Universe.",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "7714a665bfe1",
+   "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+   "link": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-09T06:04:41.000Z",
+   "sourceId": "bbc-sci",
+   "source": "BBC Science & Environment",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3070/live/6204a190-f32b-11f1-99a1-253766e7ad8b.jpg",
+   "categories": [],
+   "displayTitle": "Scotland's climate risk outpacing preparedness, advisors warn",
+   "summary": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
+   "topics": [
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "d4fde8835b4d",
+   "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+   "link": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-09T01:21:51.000Z",
+   "sourceId": "bbc-sci",
+   "source": "BBC Science & Environment",
+   "section": "calm",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2759/live/ab6f01f0-f39d-11f1-99a1-253766e7ad8b.jpg",
+   "categories": [],
+   "displayTitle": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+   "summary": "coli spikes over the last year.",
+   "topics": [
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "082b9fb45c89",
+   "title": "Jennifer Barreto is the first mother to win Miss Universe",
+   "link": "https://www.optimistdaily.com/2026/12/jennifer-barreto-is-the-first-mother-to-win-miss-universe/",
+   "published": "2026-12-09T00:00:56.000Z",
+   "sourceId": "optimist",
+   "source": "The Optimist Daily",
+   "section": "good",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/Jennifer_Barreto_of_Puerto_Rico_won_Miss_Universe_2026_cropped-e1796689122623-1024x756.jpg",
+   "categories": [
+    "Arts & Culture",
+    "Education",
+    "Evergreen",
+    "Gender",
+    "Trending",
+    "culture",
+    "entertainment",
+    "Jennifer Barreto",
+    "married women in pageants",
+    "Miss Puerto Rico",
+    "Miss Universe 2026",
+    "motherhood",
+    "mothers in Miss Universe",
+    "Puerto Rico",
+    "women",
+    "women's ambition"
+   ],
+   "displayTitle": "Jennifer Barreto is the first mother to win Miss Universe",
+   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For most of its 75 years, the Miss Universe pageant had a strict idea of who could compete.",
+   "topics": [
+    "Culture",
+    "Animals",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "d077203dbd19",
+   "title": "Avoider, competitor, compromiser? Know your conflict style this holiday season",
+   "link": "https://www.optimistdaily.com/2026/12/avoider-competitor-compromiser-know-your-conflict-style-this-holiday-season/",
+   "published": "2026-12-09T00:00:18.000Z",
+   "sourceId": "optimist",
+   "source": "The Optimist Daily",
+   "section": "good",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/family-having-gadget-free-christmas-Depositphotos_338544352_S.jpg",
+   "categories": [
+    "Evergreen",
+    "Health",
+    "Homelife",
+    "Lifestyle",
+    "Mental Health",
+    "communication tips",
+    "conflict styles",
+    "family",
+    "family gatherings",
+    "holiday family conflict",
+    "holiday stress",
+    "Holidays",
+    "Mental health",
+    "Relationships",
+    "setting boundaries",
+    "Thomas-Kilmann conflict modes"
+   ],
+   "displayTitle": "Avoider, competitor, compromiser? Know your conflict style this holiday season",
+   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Somewhere between the airport pickup and the second helping of stuffing, a certain feeling settles in.",
+   "topics": [
+    "Innovation",
+    "Health",
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "3660d3b871bf",
+   "title": "\"I do not recall\"",
+   "link": "https://www.readtangle.com/otherposts/i-do-not-recall/",
+   "published": "2026-12-08T23:37:35.000Z",
+   "sourceId": "tangle",
+   "source": "Tangle (balanced politics)",
+   "section": "calm",
+   "image": "https://storage.ghost.io/c/4a/93/4a939b47-6a19-4b38-a13c-89d5a0f0d6dd/content/images/2026/12/Huang3-1.png",
+   "categories": [
+    "take-only"
+   ],
+   "displayTitle": "\"I do not recall\"",
+   "summary": "A look at the Jensen Huang hearing.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "cb7d86f3fb4d",
+   "title": "Cryoablation: Minimally Invasive Early-Stage Breast Cancer Treatment Is Alternative to Surgery, Trial Suggests",
+   "link": "https://nicenews.com/health-and-wellness/cryoablation-early-stage-breast-cancer/",
+   "published": "2026-12-08T23:00:00.000Z",
+   "sourceId": "nicenews",
+   "source": "Nice News",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "Health"
+   ],
+   "displayTitle": "Cryoablation: Minimally Invasive Early-Stage Breast Cancer Treatment Is Alternative to Surgery, Trial Suggests",
+   "summary": "Some patients with early-stage breast cancer can safely forgo surgery in favor of a minimally invasive outpatient procedure called cryoablation, new research suggests.",
+   "topics": [
+    "Health",
+    "Science"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "c6c56e30250d",
+   "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
+   "link": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474",
+   "published": "2026-12-08T22:47:54.000Z",
+   "sourceId": "conversation",
+   "source": "The Conversation",
+   "section": "calm",
+   "image": "https://images.theconversation.com/files/776501/original/file-20261206-62-kx9qoa.jpg?ixlib=rb-4.1.1&amp;rect=625%2C0%2C6750%2C4500&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+   "categories": [],
+   "displayTitle": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
+   "summary": "Quantum computers might one day break much of the cryptography that keeps us safe online. But mathematicians are already working to counter the threat.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "6debd6f887c0",
+   "title": "AfD takes power in Saxony-Anhalt: here’s what first far-right victory since 1945 means for Germany and Europe",
+   "link": "https://theconversation.com/afd-takes-power-in-saxony-anhalt-heres-what-first-far-right-victory-since-1945-means-for-germany-and-europe-298644",
+   "published": "2026-12-08T16:52:42.000Z",
+   "sourceId": "conversation",
+   "source": "The Conversation",
+   "section": "calm",
+   "image": "https://counter.theconversation.com/content/298644/count.gif",
+   "categories": [],
+   "displayTitle": "AfD takes power in Saxony-Anhalt: here’s what first far-right victory since 1945 means for Germany and Europe",
+   "summary": "The election of an Alternative für Deutschland government in Saxony-Anhalt a watershed moment for German politics.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "5e41889cbabd",
+   "title": "5 books that offer a window into modern China — without the cliches",
+   "link": "https://bigthink.com/books/5-books-on-china/",
+   "published": "2026-12-08T15:30:00.000Z",
+   "sourceId": "bigthink",
+   "source": "Big Think",
+   "section": "mind",
+   "image": "https://bigthink.com/wp-content/uploads/2026/12/5-books-modern-china.jpg?quality=85&w=640",
+   "categories": [],
+   "displayTitle": "5 books that offer a window into modern China — without the cliches",
+   "summary": "Depending on which book, blog post, or news article you read, the China you encounter could be a wildly different place: a techno utopia, a dystopian surveillance state, a geopolitical threat, a tradition-bound culture, or a meme-able TikTok fashion statement.",
+   "topics": [
+    "Relationships",
+    "Happiness"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "61d03a83327c",
+   "title": "AOC to run for Senate, quieting speculation she will run for President.",
+   "link": "https://www.readtangle.com/aoc-to-run-for-senate-quieting-speculation-she-will-run-for-president/",
+   "published": "2026-12-08T14:20:09.000Z",
+   "sourceId": "tangle",
+   "source": "Tangle (balanced politics)",
+   "section": "calm",
+   "image": "https://i.ytimg.com/vi/7EeLqISx6ec/hqdefault.jpg",
+   "categories": [],
+   "displayTitle": "AOC to run for Senate, quieting speculation she will run for President.",
+   "summary": "Congresswoman Alexandria Ocasio-Cortez (D-NY) has announced that she will run for Senate in 2028, quieting speculation that she may run for president.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "6a378e64ff7a",
+   "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus",
+   "link": "https://theconversation.com/bundibugyo-ebola-and-the-search-for-a-vaccine-inside-the-largest-outbreak-of-a-rare-virus-297582",
+   "published": "2026-12-08T13:59:18.000Z",
+   "sourceId": "conversation",
+   "source": "The Conversation",
+   "section": "calm",
+   "image": "https://counter.theconversation.com/content/297582/count.gif",
+   "categories": [],
+   "displayTitle": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus",
+   "summary": "Bundibugyo virus has remained one of the lesser studied members of the Ebola family. Before 2026, only two recognised outbreaks had been recorded.",
+   "topics": [
+    "Animals",
+    "Health"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "0c3f0c89854b",
+   "title": "Man Pulls Unconscious Man From Train Tracks Less Than a Second Before Train Speeds Through",
+   "link": "https://www.sunnyskyz.com/good-news/6372/Man-Pulls-Unconscious-Man-From-Train-Tracks-Less-Than-a-Second-Before-Train-Speeds-Through",
+   "published": "2026-12-08T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/man-saves-person-on-tracks-seconds-before-train-6b18069abc71b7.41549948.jpg",
+   "categories": [],
+   "displayTitle": "Man Pulls Unconscious Man From Train Tracks Less Than a Second Before Train Speeds Through",
+   "summary": "",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "6dd98a2adffe",
+   "title": "How to Cultivate Hope in Schools When Society Is in Crisis",
+   "link": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_hope_in_schools_when_society_is_in_crisis",
+   "published": "2026-12-08T12:15:00.000Z",
+   "sourceId": "greatergood",
+   "source": "Greater Good Magazine (UC Berkeley)",
+   "section": "mind",
+   "image": null,
+   "categories": [],
+   "displayTitle": "How to Cultivate Hope in Schools When Society Is in Crisis",
+   "summary": "We tend to treat hope as a feeling: something we have in abundance on good days and struggle to find on bad ones. Yet our research highlights that in environments of crisis, hope can no longer be just a feeling; it must be action. It is critical social and emotional infrastructure for survival.",
+   "topics": [
+    "Happiness",
+    "Self-Awareness"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "899d90b52bd1",
+   "title": "Your daydreams are stranger than you think",
+   "link": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+   "published": "2026-12-08T11:00:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/7916a720-c30c-4221-a2e9-5b09cc0fb7c0/sz-2012-10-14t120000z_1695068494_gm1e8ae0urd01_rtrmadp_3_space-shuttle.jpg?top=133&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "Your daydreams are stranger than you think",
+   "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "5cec85e989c7",
+   "title": "Someone else’s war",
+   "link": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
+   "published": "2026-12-08T11:00:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/331a7662-94d1-4866-9e7c-71a0606892a4/bloodied-sneaker.jpg?top=231&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "Someone else’s war",
+   "summary": "Like many young Nepalis, I went abroad for work.",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "e8e6a06b86b3",
+   "title": "“Untraditional” Hanukkah Celebrations Are Often Full of Traditions for Jews of Color",
+   "link": "https://nicenews.com/culture/untraditional-hanukkah-celebrations-full-of-traditions-jews-of-color/",
+   "published": "2026-12-08T02:00:00.000Z",
+   "sourceId": "nicenews",
+   "source": "Nice News",
+   "section": "good",
+   "image": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/file-20221215-24-i4s7r.jpeg",
+   "categories": [
+    "Culture"
+   ],
+   "displayTitle": "“Untraditional” Hanukkah Celebrations Are Often Full of Traditions for Jews of Color",
+   "summary": "Hanukkah, the Jewish “festival of lights,” commemorates a story of a miracle, when oil meant to last for one day lasted for eight.",
+   "topics": [
+    "Space",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "cce6c315c930",
+   "title": "A vet’s winter safety tips for dogs, from coat checks to indoor play",
+   "link": "https://www.optimistdaily.com/2026/12/a-vets-winter-safety-tips-for-dogs-from-coat-checks-to-indoor-play/",
+   "published": "2026-12-08T00:00:55.000Z",
+   "sourceId": "optimist",
+   "source": "The Optimist Daily",
+   "section": "good",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/fluffy-white-maltese-dog-dressed-Depositphotos_863369482_S.jpg",
+   "categories": [
+    "Evergreen",
+    "Homelife",
+    "Lifestyle",
+    "animals",
+    "dog frostbite signs",
+    "dog winter care",
+    "Dogs",
+    "dogs in cold weather",
+    "home",
+    "indoor games for dogs",
+    "pet safety",
+    "Pets",
+    "protecting dog paws in winter",
+    "Winter",
+    "winter dog walks"
+   ],
+   "displayTitle": "A vet’s winter safety tips for dogs, from coat checks to indoor play",
+   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM You clip on the leash, open the front door, and your dog takes one look at the gray, slushy sidewalk and plants all four paws on the welcome mat. Maybe they go a few steps and start lifting one foot, then another.",
+   "topics": [
+    "Animals",
+    "Environment",
+    "Space"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ae6a01c7a8ab",
+   "title": "Same-sex marriage in Japan gets its first court recognition",
+   "link": "https://www.optimistdaily.com/2026/12/same-sex-marriage-in-japan-gets-its-first-court-recognition/",
+   "published": "2026-12-08T00:00:12.000Z",
+   "sourceId": "optimist",
+   "source": "The Optimist Daily",
+   "section": "good",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/judge-wooden-mallet-symbol-of-Depositphotos_255507734_S.jpg",
+   "categories": [
+    "Evergreen",
+    "Gender",
+    "Good Governance",
+    "Politics",
+    "Social Justice",
+    "Trending",
+    "Amagasaki",
+    "Article 24",
+    "Equality",
+    "Human rights",
+    "Japan",
+    "Japan same-sex marriage ruling",
+    "Japan Supreme Court same-sex marriage",
+    "Law",
+    "LGBTQ rights",
+    "LGBTQ rights Japan",
+    "marriage equality Japan",
+    "overseas marriage recognition"
+   ],
+   "displayTitle": "Same-sex marriage in Japan gets its first court recognition",
+   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM A Japanese family court has ordered the city of Amagasaki to register the marriage of two women who wed in France, the first known ruling in Japan to recognize a same-sex couple married abroad as legally married at home.",
+   "topics": [
+    "Innovation",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "71670e236b28",
+   "title": "Reclaim Your No—and Say Yes to Yourself",
+   "link": "https://www.mindful.org/reclaim-your-no-and-say-yes-to-yourself/",
+   "published": "2026-12-07T23:00:00.000Z",
+   "sourceId": "mindful",
+   "source": "Mindful",
+   "section": "mind",
+   "image": null,
+   "categories": [
+    "Personal Essays",
+    "Burnout",
+    "Communication",
+    "Mental Health",
+    "Resilience",
+    "top stories"
+   ],
+   "displayTitle": "Reclaim Your No—and Say Yes to Yourself",
+   "summary": "Think back over the last week. ) Can you recall the last few times someone...",
+   "topics": [
+    "Happiness",
+    "Health"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "86a215ea3612",
+   "title": "A decade ago, just 50 of these critically endangered birds remained in the wild. One zoo’s new hatchling signals hope",
+   "link": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna",
+   "published": "2026-12-07T20:05:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1710dad7ab8a191623173e_6b1710d80ba135a44e8c1471_endangered-species-bali-myna-featured.webp",
+   "categories": [],
+   "displayTitle": "A decade ago, just 50 of these critically endangered birds remained in the wild. One zoo’s new hatchling signals hope",
+   "summary": "Although Chester Zoo is over 7,000 miles away from the songbird’s native habitat, the breeding program has proved invaluable to the future of the species.",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "fd5e516d74e7",
+   "title": "Ahosikamma: How to Make Space for Forgiveness and Begin Again",
+   "link": "https://www.mindful.org/ahosikamma-how-to-make-space-for-forgiveness-and-begin-again/",
+   "published": "2026-12-07T18:44:56.000Z",
+   "sourceId": "mindful",
+   "source": "Mindful",
+   "section": "mind",
+   "image": null,
+   "categories": [
+    "Loving-Kindness & Compassion",
+    "Personal Essays",
+    "Relationships",
+    "Difficult Emotions",
+    "Forgiveness",
+    "premium"
+   ],
+   "displayTitle": "Ahosikamma: How to Make Space for Forgiveness and Begin Again",
+   "summary": "Can you make the willingness to acknowledge hurt and keep the door open to forgiveness a regular practice? Teacher Maiko Nomiyama explores the Thai concept of ahosikamma .",
+   "topics": [
+    "Relationships",
+    "Self-Awareness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "55c43e526be2",
+   "title": "The Jensen Huang hearing.",
+   "link": "https://www.readtangle.com/jensen-huang-hearing-december-2026/",
+   "published": "2026-12-07T16:48:05.000Z",
+   "sourceId": "tangle",
+   "source": "Tangle (balanced politics)",
+   "section": "calm",
+   "image": "https://storage.ghost.io/c/4a/93/4a939b47-6a19-4b38-a13c-89d5a0f0d6dd/content/images/2026/12/Huang3.png",
+   "categories": [
+    "Jensen Huang",
+    "Alice Huang",
+    "Nvidia",
+    "AI chips",
+    "AI",
+    "Artificial Intelligence",
+    "Howard Lutnick",
+    "AI race",
+    "Export controls",
+    "AI development",
+    "Affair",
+    "China",
+    "US-China",
+    "Chinese spy",
+    "This day in history",
+    "Pearl Harbor"
+   ],
+   "displayTitle": "The Jensen Huang hearing.",
+   "summary": "Plus, looking back on the Pearl Harbor attacks, 85 years later.",
+   "topics": [
+    "Culture",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "d46a7ba25526",
+   "title": "How to Cultivate Self-Worth and Secure-ish Attachment",
+   "link": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment",
+   "published": "2026-12-07T16:18:00.000Z",
+   "sourceId": "greatergood",
+   "source": "Greater Good Magazine (UC Berkeley)",
+   "section": "mind",
+   "image": null,
+   "categories": [],
+   "displayTitle": "How to Cultivate Self-Worth and Secure-ish Attachment",
+   "summary": "Why do some people feel unworthy of their successes in life and in love? It may surprise you, but even the most accomplished among us can walk around with low self-esteem, feeling like imposters and questioning our sense of worth.",
+   "topics": [
+    "Relationships"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "e38534141504",
+   "title": "A record number of Latinas will serve in Congress",
+   "link": "https://www.goodgoodgood.co/articles/record-number-latinas-congress",
+   "published": "2026-12-07T15:55:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b16d6c436292aa130a8dd43_6b16d6c2c9fd7b589333fe61_latinas-congress-featured.webp",
+   "categories": [],
+   "displayTitle": "A record number of Latinas will serve in Congress",
+   "summary": "S.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "2998832b3deb",
+   "title": "Digital photography and AI help researchers document humpback whales’ comeback in Rio",
+   "link": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil",
+   "published": "2026-12-07T15:38:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b16d018b9fb05ea7ebcbbc1_6b16cfe506279ecd5450a42a_ai-photography-humpback-whales-rio-brazil-featured.jpeg",
+   "categories": [],
+   "displayTitle": "Digital photography and AI help researchers document humpback whales’ comeback in Rio",
+   "summary": "In 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.",
+   "topics": [
+    "Science",
+    "Animals",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "1ed0c407fa3c",
+   "title": "Neighbors Spend $20,000 to Pave Road So Mother in Wheelchair Can Finally Reach Her Childrenand#039;s School Bus Stop",
+   "link": "https://www.sunnyskyz.com/good-news/6371/Neighbors-Spend-20-000-to-Pave-Road-So-Mother-in-Wheelchair-Can-Finally-Reach-Her-Childrenand-039-s-School-Bus-Stop",
+   "published": "2026-12-07T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/neighbors-good-news-pave-road-6b16a6f843ebf2.51603916.jpg",
+   "categories": [],
+   "displayTitle": "Neighbors Spend $20,000 to Pave Road So Mother in Wheelchair Can Finally Reach Her Childrenand#039;s School Bus Stop",
+   "summary": "",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "fc4afd85aacd",
+   "title": "The neuroscience of how gaslighting makes you doubt your own mind",
+   "link": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+   "published": "2026-12-07T11:00:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/5c0e5a98-ef85-4e1b-b66a-93ade11ff056/sz-alamy-hcd82w.jpg?top=109&left=0&cropWidth=2080&cropHeight=1170&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "The neuroscience of how gaslighting makes you doubt your own mind",
+   "summary": "Freudian theories are rich but unscientific.",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "8fe14d6cb092",
+   "title": "Teen Raised $110K to Honor Pearl Harbor’s Legacy — And Used It to Create a 3D Experience You Can Access Online",
+   "link": "https://nicenews.com/humanity/harrison-johnson-pearl-harbor-virtual-reality-experience/",
+   "published": "2026-12-07T08:01:00.000Z",
+   "sourceId": "nicenews",
+   "source": "Nice News",
+   "section": "good",
+   "image": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/Top-1024x768-2-1.jpg",
+   "categories": [
+    "Exclusive",
+    "Humanity"
+   ],
+   "displayTitle": "Teen Raised $110K to Honor Pearl Harbor’s Legacy — And Used It to Create a 3D Experience You Can Access Online",
+   "summary": "When Nice News first spoke to Harrison Johnson back in 2023, he was on an important mission. Ten years old at the time, he had set out to raise $100,000 to honor the heroes and history connected to the Dec. 7, 1941, attack on Pearl Harbor.",
+   "topics": [
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "c8d750af14f7",
+   "title": "Uzbekistan Is Writing a New Chapter for Young Readers",
+   "link": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
+   "published": "2026-12-07T08:00:40.000Z",
+   "sourceId": "rtbc",
+   "source": "Reasons to be Cheerful",
+   "section": "good",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/IMG_3366.jpg",
+   "categories": [
+    "Education",
+    "books",
+    "education",
+    "libraries",
+    "youth"
+   ],
+   "displayTitle": "Uzbekistan Is Writing a New Chapter for Young Readers",
+   "summary": "As a high school student in Uzbekistan, Komiljon Ibrokhimov was frustrated by his inability to access important books in his mother tongue. The 20-year-old aspiring economist wanted to read the great works of Adam Smith, Karl Marx and more.",
+   "topics": [
+    "Community",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "7c34cca8142f",
+   "title": "Geminids, a supermoon and two planet parades: December’s sky calendar",
+   "link": "https://www.optimistdaily.com/2026/12/geminids-a-supermoon-and-two-planet-parades-decembers-sky-calendar/",
+   "published": "2026-12-07T00:00:42.000Z",
+   "sourceId": "optimist",
+   "source": "The Optimist Daily",
+   "section": "good",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/geminid-meteor-in-the-night-Depositphotos_107459506_S.jpg",
+   "categories": [
+    "Evergreen",
+    "Lifestyle",
+    "Astronomy",
+    "astronomy events",
+    "cold supermoon",
+    "Geminid meteor shower 2026",
+    "nature",
+    "northern lights",
+    "planet parade December",
+    "science",
+    "space",
+    "stargazing calendar",
+    "Ursid meteor shower",
+    "Winter",
+    "Winter solstice"
+   ],
+   "displayTitle": "Geminids, a supermoon and two planet parades: December’s sky calendar",
+   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM On December 23, the full moon will sit 221,667 miles (about 356,700 kilometers) from Earth, the closest it has come since 2018.",
+   "topics": [
+    "Space",
+    "Environment",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ec4f50993b04",
+   "title": "Is Chuck Schumer actually an effective leader?",
+   "link": "https://www.readtangle.com/is-chuck-schumer-actually-an-effective-leader/",
+   "published": "2026-12-06T19:59:32.000Z",
+   "sourceId": "tangle",
+   "source": "Tangle (balanced politics)",
+   "section": "calm",
+   "image": "https://i.ytimg.com/vi/atCZnbk81jI/hqdefault.jpg",
+   "categories": [],
+   "displayTitle": "Is Chuck Schumer actually an effective leader?",
+   "summary": "Love what you see?",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "c1e24e9c4340",
+   "title": "The Argument That Changed My Mind About Chuck Schumer",
+   "link": "https://www.readtangle.com/the-argument-that-changed-my-mind-about-chuck-schumer/",
+   "published": "2026-12-06T19:29:53.000Z",
+   "sourceId": "tangle",
+   "source": "Tangle (balanced politics)",
+   "section": "calm",
+   "image": "https://i.ytimg.com/vi/XBP2Nt_15zg/hqdefault.jpg",
+   "categories": [],
+   "displayTitle": "The Argument That Changed My Mind About Chuck Schumer",
+   "summary": "Is Chuck Schumer actually an effective leader? In this clip from Suspension of the Rules, the hosts take on Sen.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "cbc2a584461b",
+   "title": "JD, You’re the Vice President. Stop Acting Like a Podcaster.",
+   "link": "https://www.readtangle.com/jd-youre-the-vice-president-stop-acting-like-a-podcaster/",
+   "published": "2026-12-06T17:00:39.000Z",
+   "sourceId": "tangle",
+   "source": "Tangle (balanced politics)",
+   "section": "calm",
+   "image": "https://i.ytimg.com/vi/QflkvXJyRpY/hqdefault.jpg",
+   "categories": [],
+   "displayTitle": "JD, You’re the Vice President. Stop Acting Like a Podcaster.",
+   "summary": "Does JD Vance think he's just a podcaster? In this clip from Suspension of the Rules, the hosts react to a new speech from Vice President JD Vance.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "4b88185c2632",
+   "title": "The Sunday — December 6",
+   "link": "https://www.readtangle.com/the-sunday-december-6-2026/",
+   "published": "2026-12-06T12:52:00.000Z",
+   "sourceId": "tangle",
+   "source": "Tangle (balanced politics)",
+   "section": "calm",
+   "image": "https://storage.ghost.io/c/4a/93/4a939b47-6a19-4b38-a13c-89d5a0f0d6dd/content/images/2026/12/nov-29-1--1-.png",
+   "categories": [
+    "The Sunday",
+    "Tariffs",
+    "Iowa Army Ammunition Plant",
+    "Chuck Schumer",
+    "semiautomatic rifles",
+    "NPVIC"
+   ],
+   "displayTitle": "The Sunday — December 6",
+   "summary": "This is the Tangle Sunday Edition, a brief roundup of our independent politics coverage plus some extra features for your Sunday morning reading. What the left is doodling. What the right is doodling. Today’s Partner Hey guys, Isaac here.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "035373f19c26",
+   "title": "7 Fears That Quietly Shape Our Lives and Expert Tips to Overcome Them",
+   "link": "https://nicenews.com/humanity/7-fears-expert-tips-overcome/",
+   "published": "2026-12-05T23:30:00.000Z",
+   "sourceId": "nicenews",
+   "source": "Nice News",
+   "section": "good",
+   "image": "https://inbox-media-offload.nicenews.com/wp-content/uploads/2026/05/AdobeStock_694517878-1024x683.jpeg",
+   "categories": [
+    "Exclusive",
+    "Humanity"
+   ],
+   "displayTitle": "7 Fears That Quietly Shape Our Lives and Expert Tips to Overcome Them",
+   "summary": "Think back to the first time you stood on the high dive as a kid, heart racing as you peered down at the water and debated whether to leap. That moment of indecision illustrates the internal tug-of-war between our instinct to stay safe and our desire to discover our potential.",
+   "topics": [
+    "Science"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "9db8bebc25f3",
+   "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
+   "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
+   "published": "2026-12-05T13:00:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b12baa82b279855b0a50207_Good-News-This-Week-December-05-2026.jpg",
+   "categories": [],
+   "displayTitle": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
+   "summary": "Your weekly roundup of the best good news worth celebrating...",
+   "topics": [
+    "Environment",
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "7220d1cf9e4f",
+   "title": "When Your Child Tells You You’ve Hurt Them",
+   "link": "https://www.mindful.org/when-your-child-tells-you-youve-hurt-them/",
+   "published": "2026-12-05T03:29:04.000Z",
+   "sourceId": "mindful",
+   "source": "Mindful",
+   "section": "mind",
+   "image": null,
+   "categories": [
+    "Magazine",
+    "Parenting & Family",
+    "Difficult Emotions",
+    "Mindful Parenting",
+    "premium"
+   ],
+   "displayTitle": "When Your Child Tells You You’ve Hurt Them",
+   "summary": "How mindfulness can help parents stay present through shame, defensiveness, and grief.",
+   "topics": [
+    "Relationships",
+    "Meditation",
+    "Self-Awareness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "388275346da0",
+   "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
+   "link": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
+   "published": "2026-12-04T21:07:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b132a6605a6de3521bcda4a_6b132a65e3b5ef1afd835a7d_jewish-nonprofit-solar-power-hanukkah-featured-3.webp",
+   "categories": [],
+   "displayTitle": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
+   "summary": "6 million kilowatt-hours of clean energy.",
+   "topics": [
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "f1302a958dbb",
+   "title": "Man Unclogs Storm Drain at Flooded Apartment Complex, Then Rushes to Hospital Where Wife Is in Labor",
+   "link": "https://www.sunnyskyz.com/good-news/6370/Man-Unclogs-Storm-Drain-at-Flooded-Apartment-Complex-Then-Rushes-to-Hospital-Where-Wife-Is-in-Labor",
+   "published": "2026-12-04T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/man-unclogs-storm-drain-baby-6b12c8fa20e5e3.95680370.jpg",
+   "categories": [],
+   "displayTitle": "Man Unclogs Storm Drain at Flooded Apartment Complex, Then Rushes to Hospital Where Wife Is in Labor",
+   "summary": "",
+   "topics": [
+    "Health"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "a45c285a3bb9",
+   "title": "There’s More to Resilience Than Bouncing Back From Hardship",
+   "link": "https://greatergood.berkeley.edu/article/item/theres_more_to_resilience_than_bouncing_back_from_hardship",
+   "published": "2026-12-04T12:48:00.000Z",
+   "sourceId": "greatergood",
+   "source": "Greater Good Magazine (UC Berkeley)",
+   "section": "mind",
+   "image": null,
+   "categories": [],
+   "displayTitle": "There’s More to Resilience Than Bouncing Back From Hardship",
+   "summary": "Resilience can sound empowering. Yet it can also become a responsibility, a socially imposed burden that people are expected to demonstrate when they are ill, aging, or struggling. We are often told to be resilient.",
+   "topics": [
+    "Relationships",
+    "Habits",
+    "Happiness"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "baafa5bbf6ab",
+   "title": "How the ‘surreal’ was drained of its radical potential",
+   "link": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
+   "published": "2026-12-04T11:00:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/82c6ead4-4121-401b-9826-c42967f268ac/sz-parade-gettyimages-1136637479.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "How the ‘surreal’ was drained of its radical potential",
+   "summary": "A century after Surrealism’s revolutionary origins, the word has come to mean nearly the opposite of what it used to - by Brittany Rosemary Jones Read on Psyche",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "e2c9742813a1",
+   "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
+   "link": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
+   "published": "2026-12-04T08:00:11.000Z",
+   "sourceId": "rtbc",
+   "source": "Reasons to be Cheerful",
+   "section": "good",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f386.png",
+   "categories": [
+    "The Spark",
+    "community",
+    "community projects",
+    "holidays",
+    "philanthropy"
+   ],
+   "displayTitle": "The Spark: Dreaming Up Communal New Year’s Resolutions",
+   "summary": "Welcome back to The Spark, our monthly celebration of how people just like you are creating positive change, one meaningful step at a time. The Spark is generously supported by Laura Rice. Sign up to Reasons to be Cheerful’s weekly newsletter here and you’ll get The Spark in your inbox at the...",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "8a007d46fdbb",
+   "title": "Baker Re-Creates Felled Sycamore Gap Tree Out of Gingerbread",
+   "link": "https://nicenews.com/culture/baker-gingerbread-sycamore-gap-tree/",
+   "published": "2026-12-04T00:00:00.000Z",
+   "sourceId": "nicenews",
+   "source": "Nice News",
+   "section": "good",
+   "image": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/baker-makes-ama-1643672.jpg",
+   "categories": [
+    "Culture"
+   ],
+   "displayTitle": "Baker Re-Creates Felled Sycamore Gap Tree Out of Gingerbread",
+   "summary": "A baker has re-created the setting of the beloved Sycamore Gap tree — out of gingerbread. David Foster, 71, spent weeks designing, baking, and putting together the scene around Northumberland, England’s famed Robin Hood tree using the spiced biscuit.",
+   "topics": [
+    "Environment",
+    "Community",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "0b889272d3e1",
+   "title": "The Season for Slowing Down",
+   "link": "https://zenhabits.net/slow-season/",
+   "published": "2026-12-04T00:00:00.000Z",
+   "sourceId": "zenhabits",
+   "source": "Zen Habits",
+   "section": "mind",
+   "image": null,
+   "categories": [],
+   "displayTitle": "The Season for Slowing Down",
+   "summary": "By Leo Babauta As I write this, darkness has started to come in the middle of the afternoon, which is something that goes against every cell of my tropical body. I was raised in Guam, in the middle of the Pacific, where we have hot and humid days all year round.",
+   "topics": [
+    "Habits"
+   ],
+   "readMinutes": 5
+  },
+  {
+   "id": "07628a00798b",
+   "title": "You Don’t Have to Earn Belonging",
+   "link": "https://www.mindful.org/you-dont-have-to-earn-belonging/",
+   "published": "2026-12-03T21:04:00.000Z",
+   "sourceId": "mindful",
+   "source": "Mindful",
+   "section": "mind",
+   "image": null,
+   "categories": [
+    "Personal Essays",
+    "Belonging",
+    "Difficult Emotions",
+    "Mindfulness",
+    "Resilience"
+   ],
+   "displayTitle": "You Don’t Have to Earn Belonging",
+   "summary": "December has a way of turning life into a report card. What did I accomplish this year? What did I fail to finish? What should...",
+   "topics": [
+    "Meditation",
+    "Self-Awareness",
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "d7ca13c03242",
+   "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
+   "link": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
+   "published": "2026-12-03T21:02:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b11ce9616ddb428f40fcebc_6b11ce95e2e8e65d2720425f_rare-muscular-dystrophy-breakthrough-treatment-woods-featured-4.webp",
+   "categories": [],
+   "displayTitle": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
+   "summary": "On November 23, the FDA approved the first-ever treatment for any form of limb-girdle muscular dystrophy.",
+   "topics": [
+    "Health",
+    "Innovation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "5283c2b8e992",
+   "title": "A 180-mile power line was set to undo 20 years of progress for an endangered species. Kansans pushed back — and won",
+   "link": "https://www.goodgoodgood.co/articles/endangered-species-kansas-black-footed-ferrets",
+   "published": "2026-12-03T15:06:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b109b99867168a9f18c5bf8_6b109b9803a24974221e47be_endangered-species-kansas-black-footed-ferrets-featured.webp",
+   "categories": [],
+   "displayTitle": "A 180-mile power line was set to undo 20 years of progress for an endangered species. Kansans pushed back — and won",
+   "summary": "Black-footed ferrets are key indicators of grassland health — but the species’ recovery has been hard-fought.",
+   "topics": [
+    "Animals",
+    "Health"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "d9b25958de80",
+   "title": "and#039;I Wasnand#039;t Letting Him Get Awayand#039;: Two Women Chase Down Stolen Van to Help Beloved Deli Owner",
+   "link": "https://www.sunnyskyz.com/good-news/6369/and-039-I-Wasnand-039-t-Letting-Him-Get-Awayand-039-Two-Women-Chase-Down-Stolen-Van-to-Help-Beloved-Deli-Owner",
+   "published": "2026-12-03T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/2-women-take-back-van-stolen-6b1179c95fd6b4.79987508.jpg",
+   "categories": [],
+   "displayTitle": "and#039;I Wasnand#039;t Letting Him Get Awayand#039;: Two Women Chase Down Stolen Van to Help Beloved Deli Owner",
+   "summary": "",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "68fd40664e8c",
+   "title": "Anatomy of a fall",
+   "link": "https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality",
+   "published": "2026-12-03T11:00:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/28174f44-bcd8-4543-8b1c-15732302f0a7/sz-par183703.jpg?top=133&left=0&cropWidth=2544&cropHeight=1431&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "Anatomy of a fall",
+   "summary": "My ageing father loved to quote Rilke: ‘You must change your life.’ He resisted accepting that himself - by Vicky Grut Read on Psyche",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "5e8b62c29a8c",
+   "title": "How Seahorses Came Home to the Gulf of Naples",
+   "link": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
+   "published": "2026-12-03T08:00:37.000Z",
+   "sourceId": "rtbc",
+   "source": "Reasons to be Cheerful",
+   "section": "good",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/20260711_213037.jpg",
+   "categories": [
+    "Climate + Environment",
+    "conservation",
+    "oceans",
+    "seagrass"
+   ],
+   "displayTitle": "How Seahorses Came Home to the Gulf of Naples",
+   "summary": "Last July, a small team of researchers was out on a routine monitoring dive in the Gaiola Underwater Park Marine Protected Area (MPA) in the Gulf of Naples, Italy, when they saw something unexpected. According to Maurizio Simeone, director of the MPA, they were counting shoots and leaf bundles on...",
+   "topics": [
+    "Environment",
+    "Science"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "e4b2095cf4ee",
+   "title": "364. Measles. River chief. Kiwi. Digital twin.",
+   "link": "https://substack.fixthenews.com/p/364-measles-river-chief-kiwi-digital",
+   "published": "2026-12-03T04:12:15.000Z",
+   "sourceId": "fixthenews",
+   "source": "Fix The News",
+   "section": "good",
+   "image": "https://substackcdn.com/image/fetch/$s_!wI0Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2539eaa5-27f2-441e-88ca-6fc9d96e29e6_1200x800.jpeg",
+   "categories": [],
+   "displayTitle": "364. Measles. River chief. Kiwi. Digital twin.",
+   "summary": "We’re in a much better place now.",
+   "topics": [
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "a9ed6d70556d",
+   "title": "Warren Buffett’s Enormous Charitable Gifts Reflected the “Inner Scorecard” That Guided His Life",
+   "link": "https://nicenews.com/humanity/warren-buffett-philanthropy-inner-scorecard/",
+   "published": "2026-12-02T23:30:00.000Z",
+   "sourceId": "nicenews",
+   "source": "Nice News",
+   "section": "good",
+   "image": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/file-20210809-27-g22k0d.jpg",
+   "categories": [
+    "Humanity"
+   ],
+   "displayTitle": "Warren Buffett’s Enormous Charitable Gifts Reflected the “Inner Scorecard” That Guided His Life",
+   "summary": "Warren Buffett, the billionaire widely known as the “Oracle of Omaha” because of his investment acumen, died on Dec. 1, 2026. He was 96. Based on what I learned about him as a scholar of finance and a portfolio manager, I consider Buffett a model for his ultrarich peers.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "30ec82bec8a8",
+   "title": "The Dark (and Bright) Side of Mindfulness",
+   "link": "https://www.mindful.org/the-dark-and-bright-side-of-mindfulness/",
+   "published": "2026-12-02T21:00:00.000Z",
+   "sourceId": "mindful",
+   "source": "Mindful",
+   "section": "mind",
+   "image": null,
+   "categories": [
+    "Meditation Practices",
+    "Research & Science",
+    "Difficult Emotions",
+    "Mental Health",
+    "Resilience",
+    "top stories"
+   ],
+   "displayTitle": "The Dark (and Bright) Side of Mindfulness",
+   "summary": "S. 3 million race finishers between 2010 and 2023. In addition, a...",
+   "topics": [
+    "Meditation",
+    "Self-Awareness",
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "730e9c7a1429",
+   "title": "Sean Fargo: A Body-Based Meditation for When the Holidays Feel Lonely",
+   "link": "https://www.mindful.org/sean-fargo-a-body-based-meditation-for-when-the-holidays-feel-lonely/",
+   "published": "2026-12-02T18:17:53.000Z",
+   "sourceId": "mindful",
+   "source": "Mindful",
+   "section": "mind",
+   "image": null,
+   "categories": [
+    "Podcasts & Audio",
+    "Guided Meditation",
+    "Loneliness"
+   ],
+   "displayTitle": "Sean Fargo: A Body-Based Meditation for When the Holidays Feel Lonely",
+   "summary": "A guided practice for meeting loneliness with warmth, and remembering that your body is always a place you belong.",
+   "topics": [
+    "Meditation"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "1f073de37ac9",
+   "title": "Want to Flourish? Show More Love and Care",
+   "link": "https://greatergood.berkeley.edu/article/item/want_to_flourish_show_more_love_and_care",
+   "published": "2026-12-02T16:58:00.000Z",
+   "sourceId": "greatergood",
+   "source": "Greater Good Magazine (UC Berkeley)",
+   "section": "mind",
+   "image": null,
+   "categories": [],
+   "displayTitle": "Want to Flourish? Show More Love and Care",
+   "summary": "Throughout human history, people keep asking a fundamental question: What does a worthwhile life look like? In recent years, flourishing has been proposed as a “north star” to guide our human endeavors toward an aspirational vision for human well-being.",
+   "topics": [
+    "Happiness",
+    "Relationships",
+    "Health"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "48478844d42f",
+   "title": "What We’re Reading: An Access-Centered Rave",
+   "link": "https://reasonstobecheerful.world/what-were-reading-access-centered-rave/",
+   "published": "2026-12-02T15:18:14.000Z",
+   "sourceId": "rtbc",
+   "source": "Reasons to be Cheerful",
+   "section": "good",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2024/03/NEW-YORK-TIMES-LOGO.png",
+   "categories": [
+    "What We're Reading",
+    "accessibility",
+    "child abuse",
+    "child rights",
+    "dance",
+    "disability",
+    "whole person health"
+   ],
+   "displayTitle": "What We’re Reading: An Access-Centered Rave",
+   "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. world and we just might feature it here. Rave review Yewande Komolafe, a New York Times recipe developer and columnist, has had to learn how to navigate the world in...",
+   "topics": [
+    "Animals",
+    "Health"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "f5ec26a67164",
+   "title": "High School Senior Runs Back Into Burning Home to Save His Brothers and Sisters",
+   "link": "https://www.sunnyskyz.com/good-news/6368/High-School-Senior-Runs-Back-Into-Burning-Home-to-Save-His-Brothers-and-Sisters",
+   "published": "2026-12-02T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/teen-hero-runs-into-fire-6b101209cd72d7.36437601.jpg",
+   "categories": [],
+   "displayTitle": "High School Senior Runs Back Into Burning Home to Save His Brothers and Sisters",
+   "summary": "",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "7270c4d97a8e",
+   "title": "The ‘tiny awesome things’ journal",
+   "link": "https://psyche.co/videos/keep-a-journal-of-small-things-you-love-and-build-a-reservoir-of-hope",
+   "published": "2026-12-02T11:01:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/d60eef59-f2f2-4914-ab18-640de840f855/making-a-tiny-awesome-things-journal-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "The ‘tiny awesome things’ journal",
+   "summary": "A psychologist offers prompts for a ‘tiny awesome things’ journal – and explains why it’s worth starting before you need it - Video by Doctor Ali Mattu Watch on Psyche",
+   "topics": [
+    "Happiness",
+    "Health"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "511b3d4b367a",
+   "title": "In praise of online gossip",
+   "link": "https://psyche.co/notes-to-self/how-celebrity-gossip-and-literary-scandal-eased-my-stress",
+   "published": "2026-12-02T11:00:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/814eca32-5e04-4cc0-be6e-42dc9cf1c514/sz-this-gettyimages-2255807396.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "In praise of online gossip",
+   "summary": "I used to judge online gossip.",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "26b4c72bca98",
+   "title": "We Asked Etiquette Experts if Regifting Is Rude — Here Are Their Do’s and Don’ts",
+   "link": "https://nicenews.com/lifestyle/etiquette-experts-rules-regifting/",
+   "published": "2026-12-02T00:00:00.000Z",
+   "sourceId": "nicenews",
+   "source": "Nice News",
+   "section": "good",
+   "image": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/GettyImages-2294521771.jpg",
+   "categories": [
+    "Exclusive",
+    "Lifestyle"
+   ],
+   "displayTitle": "We Asked Etiquette Experts if Regifting Is Rude — Here Are Their Do’s and Don’ts",
+   "summary": "To regift or not to regift — that is the question. But before we get to the answer, it’s helpful to consider why there’s hesitancy around the practice in the first place.",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "c2a398749428",
+   "title": "Meet December’s Teacher of the Month: 5 Quick Questions With Shalini Bahl",
+   "link": "https://www.mindful.org/meet-decembers-teacher-of-the-month-5-quick-questions-with-shalini-bahl/",
+   "published": "2026-12-01T22:06:41.000Z",
+   "sourceId": "mindful",
+   "source": "Mindful",
+   "section": "mind",
+   "image": null,
+   "categories": [
+    "Expert Interviews",
+    "Magazine",
+    "Mindfulness"
+   ],
+   "displayTitle": "Meet December’s Teacher of the Month: 5 Quick Questions With Shalini Bahl",
+   "summary": "Mindfulness teacher and researcher Shalini Bahl talks about listening to the trees, writing with her father's fountain pen, and the pause between awareness and action.",
+   "topics": [
+    "Meditation",
+    "Relationships"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "a46cc13e04c1",
+   "title": "Two YouTubers pulled off one of the ‘largest philanthropy projects in history’",
+   "link": "https://www.goodgoodgood.co/articles/mr-beast-mark-rober-youtube-water-aid",
+   "published": "2026-12-01T21:45:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b0f0165b4fb935093d91d54_6b0f016327f4cb1981a3dc0e_mr-beast-mark-rober-youtube-water-aid-featured.webp",
+   "categories": [],
+   "displayTitle": "Two YouTubers pulled off one of the ‘largest philanthropy projects in history’",
+   "summary": "The philanthropic challenge, #TeamWater, marked the third large-scale collaboration between Jimmy Donaldson, aka MrBeast, and Mark Rober.",
+   "topics": [
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "1ea9c2d11622",
+   "title": "Indigenous elders are using lifelike holograms to preserve ancient stories and languages",
+   "link": "https://www.goodgoodgood.co/articles/indigenous-elders-storytelling-holograms",
+   "published": "2026-12-01T16:04:00.000Z",
+   "sourceId": "ggg",
+   "source": "Good Good Good",
+   "section": "good",
+   "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b0de08aa67db50a0d1e5605_6b0de0884a0b40ef9daca505_indigenous-elders-storytelling-holograms-featured.webp",
+   "categories": [],
+   "displayTitle": "Indigenous elders are using lifelike holograms to preserve ancient stories and languages",
+   "summary": "The First Nation of Na-Cho Nyäk Dun teamed up with Carleton University in Ottawa, Canada to preserve the teachings of elders for generations to come.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "e0cc5c5634ac",
+   "title": "Your Happiness Calendar for December 2026",
+   "link": "https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_december_2026",
+   "published": "2026-12-01T13:33:00.000Z",
+   "sourceId": "greatergood",
+   "source": "Greater Good Magazine (UC Berkeley)",
+   "section": "mind",
+   "image": "https://greatergood.berkeley.edu/images/uploads/December_2026_Happiness_Calendar.jpeg",
+   "categories": [],
+   "displayTitle": "Your Happiness Calendar for December 2026",
+   "summary": "Our monthly Happiness Calendar is a day-by-day guide to well-being. This month, we hope it helps you contribute to your community. To open the clickable calendar, click on the image below. ) {embed=\"happiness_calendar/subscribe\"} View the latest calendar here.",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "9934e5661948",
+   "title": "Missing Grandfather With Alzheimer’s Found More Than 100 Miles Away Playing Piano on a Stranger’s Front Lawn",
+   "link": "https://www.sunnyskyz.com/good-news/6367/Missing-Grandfather-With-Alzheimer-s-Found-More-Than-100-Miles-Away-Playing-Piano-on-a-Stranger-s-Front-Lawn",
+   "published": "2026-12-01T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/missing-grandpa-found-playing-piano-6b0ebeb3470262.62746301.jpg",
+   "categories": [],
+   "displayTitle": "Missing Grandfather With Alzheimer’s Found More Than 100 Miles Away Playing Piano on a Stranger’s Front Lawn",
+   "summary": "",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "455862db66ce",
+   "title": "How to appreciate the night sky",
+   "link": "https://psyche.co/guides/how-to-appreciate-the-night-sky",
+   "published": "2026-12-01T11:00:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/6c96d9e4-85c2-48c6-b280-70e3c58ffb27/nathan-jennings-cgrnilod0eu-unsplash.jpg?top=100&left=0&cropWidth=1920&cropHeight=1080&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "How to appreciate the night sky",
+   "summary": "Don’t overlook this ageless source of wonder: wherever you live, an astronomer’s tips can help you soak it all in - by Peter Allan Read on Psyche",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "aeba02dd9d9f",
+   "title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
+   "link": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
+   "published": "2026-12-01T08:00:51.000Z",
+   "sourceId": "rtbc",
+   "source": "Reasons to be Cheerful",
+   "section": "good",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/Heenaben-Dave-talking-to-women-salt-pan-workers-about-heat-adaptation-measures-in-Gujarat.-Pic-courtesy-SEWA.jpg",
+   "categories": [
+    "Health",
+    "health",
+    "health insurance",
+    "heat",
+    "india",
+    "labor",
+    "work"
+   ],
+   "displayTitle": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
+   "summary": "In the summer of 2024, 53-year-old Suryaba Jadeja was struggling to work in the fields in the heat in Surendranagar, an arid district in Gujarat. “It was so hot, I found it almost impossible to work outdoors,” she says. A recent eye surgery made work even more uncomfortable. Then her...",
+   "topics": [
+    "Health"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "706fa7bbdb24",
+   "title": "Eight Ways to Love Your Imperfect Country",
+   "link": "https://greatergood.berkeley.edu/article/item/eight_ways_to_love_your_imperfect_country",
+   "published": "2026-11-30T16:26:00.000Z",
+   "sourceId": "greatergood",
+   "source": "Greater Good Magazine (UC Berkeley)",
+   "section": "mind",
+   "image": null,
+   "categories": [],
+   "displayTitle": "Eight Ways to Love Your Imperfect Country",
+   "summary": "People in the United States often say they love their country. For many Americans, that means they love its history as a long-running democracy and its shared ideals of freedom, equality, and self-governance.",
+   "topics": [
+    "Relationships",
+    "Happiness"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "f14e1cf4153f",
+   "title": "Uber Drivers Are Flocking to EVs",
+   "link": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
+   "published": "2026-11-30T14:58:47.000Z",
+   "sourceId": "rtbc",
+   "source": "Reasons to be Cheerful",
+   "section": "good",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/Canary-EV-chart.webp",
+   "categories": [
+    "Climate + Environment",
+    "electric cars",
+    "electric vehicles",
+    "electrification",
+    "sustainability"
+   ],
+   "displayTitle": "Uber Drivers Are Flocking to EVs",
+   "summary": "This story was originally published by Canary Media. S. electric vehicle sales fell off a cliff last year after Republicans deleted the federal EV tax credit. But sky-high gasoline prices are causing EV adoption to soar among one of the populations most exposed to fuel costs: Uber drivers.",
+   "topics": [
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "fb751bf139e5",
+   "title": "15-Year-Old Neighbor Springs Into Action to Save Man Trapped Under 5,000-Pound SUV",
+   "link": "https://www.sunnyskyz.com/good-news/6366/15-Year-Old-Neighbor-Springs-Into-Action-to-Save-Man-Trapped-Under-5-000-Pound-SUV",
+   "published": "2026-11-30T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/teen-save-neighbor-car-6b0d802943cda6.30587194.jpg",
+   "categories": [],
+   "displayTitle": "15-Year-Old Neighbor Springs Into Action to Save Man Trapped Under 5,000-Pound SUV",
+   "summary": "",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "95f3f58bbb00",
+   "title": "Paper trail",
+   "link": "https://psyche.co/videos/the-story-of-a-life-emerges-from-lines-on-paper-in-this-acclaimed-short",
+   "published": "2026-11-30T11:01:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/993b7f3b-4680-4e25-8962-af6550f3c5f9/paper-trail-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "Paper trail",
+   "summary": "From a toddler’s first scribbles to love letters and paperwork, watch a life unfold one fleeting page at a time - Directed by Don Hertzfeldt Watch on Psyche",
+   "topics": [
+    "Happiness"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "8d814feff632",
+   "title": "Schizophrenia was never just a brain disease",
+   "link": "https://psyche.co/ideas/schizophrenia-was-never-just-a-brain-disease",
+   "published": "2026-11-30T11:00:00.000Z",
+   "sourceId": "psyche",
+   "source": "Psyche",
+   "section": "mind",
+   "image": "https://images.aeonmedia.co/images/bbd1f3c8-5c14-4ac8-b568-0cc05fd83af7/sz-final-par91029.jpg?top=183&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+   "categories": [],
+   "displayTitle": "Schizophrenia was never just a brain disease",
+   "summary": "Psychiatry has long sought the roots of schizophrenia in biology.",
+   "topics": [
+    "Health"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "e39245cf2e65",
+   "title": "79-Year-Old DoorDash Driver Reminds Woman of Her Grandpa. What Happens Next Is Incredible",
+   "link": "https://www.sunnyskyz.com/good-news/6365/79-Year-Old-DoorDash-Driver-Reminds-Woman-of-Her-Grandpa-What-Happens-Next-Is-Incredible",
+   "published": "2026-11-27T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/door-dash-elderly-6b0981fe5097b7.00175119.jpg",
+   "categories": [],
+   "displayTitle": "79-Year-Old DoorDash Driver Reminds Woman of Her Grandpa. What Happens Next Is Incredible",
+   "summary": "",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "d6f9d625c8c6",
+   "title": "Making Peace With a Himalayan ‘Ghost’",
+   "link": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
+   "published": "2026-11-27T08:00:59.000Z",
+   "sourceId": "rtbc",
+   "source": "Reasons to be Cheerful",
+   "section": "good",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/shutterstock_2638176191-scaled.jpg",
+   "categories": [
+    "Climate + Environment",
+    "animals",
+    "conservation",
+    "farming",
+    "india",
+    "livestock",
+    "rural",
+    "wildlife"
+   ],
+   "displayTitle": "Making Peace With a Himalayan ‘Ghost’",
+   "summary": "Last winter, Deachen Chuskit took her cows to graze in the upper Himalayan desert of Ladakh. The snow had covered the pasturelands nearby, forcing her and other villagers to take their livestock farther from their village, Saspotse, for grazing.",
+   "topics": [
+    "Environment",
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "e047def29e73",
+   "title": "363: Peak Water? Dementia. Hunters to guardians. One more ask.",
+   "link": "https://substack.fixthenews.com/p/363-peak-water-dementia-hunters-to",
+   "published": "2026-11-27T00:18:57.000Z",
+   "sourceId": "fixthenews",
+   "source": "Fix The News",
+   "section": "good",
+   "image": "https://substackcdn.com/image/fetch/$s_!pSgJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2c95c57-dc0f-4ec3-8bc8-a4317871470f_1200x804.jpeg",
+   "categories": [],
+   "displayTitle": "363: Peak Water? Dementia. Hunters to guardians. One more ask.",
+   "summary": "We imagine ourselves perched atop a pinnacle, when in fact we are entangled in a web of life.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "9d012a603d36",
+   "title": "Know Nothing: Finding Openness in Uncertainty",
+   "link": "https://zenhabits.net/unknown/",
+   "published": "2026-11-27T00:00:00.000Z",
+   "sourceId": "zenhabits",
+   "source": "Zen Habits",
+   "section": "mind",
+   "image": null,
+   "categories": [],
+   "displayTitle": "Know Nothing: Finding Openness in Uncertainty",
+   "summary": "By Leo Babauta The world is overwhelmed by rapid change, economic stress, wild weather, animosity towards our neighbors, and unprecedented levels of uncertainty. All of us are feeling it in our own way. It’s a lot to deal with.",
+   "topics": [
+    "Relationships",
+    "Meditation"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "6a1283c91e7a",
+   "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+   "link": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
+   "published": "2026-11-26T14:00:54.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "Kids",
+    "Health",
+    "Hospitals",
+    "Medicine",
+    "Miracle",
+    "Cancer",
+    "Disease",
+    "Brain",
+    "Serendipity",
+    "Infants"
+   ],
+   "displayTitle": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+   "summary": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form of cancer. The trial had run at St.",
+   "topics": [
+    "Health",
+    "Science"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "1fa4eaf200ad",
+   "title": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
+   "link": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
+   "published": "2026-11-26T12:30:16.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "Inspiring",
+    "High School",
+    "Uplifting",
+    "University",
+    "Community",
+    "Thanksgiving",
+    "Education",
+    "Heartwarming",
+    "Farmers",
+    "Texas",
+    "Volunteer",
+    "Agriculture",
+    "Teens",
+    "Farming"
+   ],
+   "displayTitle": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
+   "summary": "Texas residents are farming land that isn’t theirs for free in order to raise money to help send kids—who also aren’t theirs—off to college.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "03787a122bbd",
+   "title": "This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy",
+   "link": "https://www.goodnewsnetwork.org/mission-joy-perfect-friendship-film-key-to-happiness/",
+   "published": "2026-11-26T11:00:41.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "Celebrities",
+    "South Africa",
+    "Film",
+    "Joy",
+    "Happy",
+    "Tibet"
+   ],
+   "displayTitle": "This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy",
+   "summary": "Thanksgiving is a time for gathering, giving thanks, and remembering that joy is possible even when life has been hard. Few films capture that spirit better than Mission: JOY.",
+   "topics": [
+    "Animals",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "bca06a709b51",
+   "title": "Good News in History, November 26",
+   "link": "https://www.goodnewsnetwork.org/events061125-2/",
+   "published": "2026-11-26T08:00:00.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "This Day In History",
+    "On this day"
+   ],
+   "displayTitle": "Good News in History, November 26",
+   "summary": "105 years ago today, Rued Langgaard’s “Music of the Spheres” (Sfærernes Musik) premiered at Konzerthaus in Karlsruhe, Germany.",
+   "topics": [
+    "Culture",
+    "Space"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ad75d9845939",
+   "title": "The Indigenous Alliance Protecting Five Million Acres of the Amazon",
+   "link": "https://substack.fixthenews.com/p/the-indigenous-alliance-protecting-b4c302bd",
+   "published": "2026-11-26T02:41:53.000Z",
+   "sourceId": "fixthenews",
+   "source": "Fix The News",
+   "section": "good",
+   "image": null,
+   "categories": [],
+   "displayTitle": "The Indigenous Alliance Protecting Five Million Acres of the Amazon",
+   "summary": "The world talks a lot about saving the Amazon. Here's what we’re missing. Meet Nemonte Nenquimo and Hernán Payaguaje, two co-founders of the Ceibo Alliance, an Indigenous-led movement helping to protect more than two million hectares of Amazon rainforest.",
+   "topics": [
+    "Environment",
+    "Culture",
+    "Animals"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "452c9c084c15",
+   "title": "Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian",
+   "link": "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/",
+   "published": "2026-11-25T19:30:55.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "World",
+    "Celebrities",
+    "Crime",
+    "Sculpture",
+    "Spain",
+    "Art",
+    "Europe"
+   ],
+   "displayTitle": "Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian",
+   "summary": "Another of the infamous gentleman art thief “Erik the Belgian’s” heists have been solved. For nearly half a century, a 13th-century carving of the Virgin Mary sat in a Spanish police database as an unsolved case.",
+   "topics": [
+    "Animals",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "90994d418f5b",
+   "title": "Roman Glass Among the Silk Road Treasures Unearthed in Nomadic Noble’s Tomb",
+   "link": "https://www.goodnewsnetwork.org/roman-glass-among-the-silk-road-treasures-unearthed-in-nomadic-nobles-tomb/",
+   "published": "2026-11-25T16:30:05.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "World",
+    "Asia",
+    "China",
+    "Ancient",
+    "Archeology",
+    "South Korea",
+    "Mongolia"
+   ],
+   "displayTitle": "Roman Glass Among the Silk Road Treasures Unearthed in Nomadic Noble’s Tomb",
+   "summary": "The legendary character of the Silk Road was in full focus recently in Mongolia, where excavations of a nomad’s tomb unearthed objects all the way from Classical Rome.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "4a8025bbb1cd",
+   "title": "‘Autos for Love’ Owners Delight in Giving Away Cars to Needy Neighbors",
+   "link": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
+   "published": "2026-11-25T14:00:36.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "Inspiring",
+    "Heartwarming",
+    "Kindness",
+    "Charity",
+    "Donation",
+    "Texas",
+    "Automotive",
+    "Giving"
+   ],
+   "displayTitle": "‘Autos for Love’ Owners Delight in Giving Away Cars to Needy Neighbors",
+   "summary": "Once a year, the owners of a Texas auto-repair shop would refurbish a donated car and then hand the keys to a member of their community in need. But thanks to their generosity and the generosity of others, they’ve been able to turbocharge their giving, with multiple vehicles going out ever year.",
+   "topics": [
+    "Community",
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "e345d3f175a6",
+   "title": "82-Year-Old Woman Gets the Best Holiday Gift After Losing Her Beloved Dog",
+   "link": "https://www.sunnyskyz.com/good-news/6364/82-Year-Old-Woman-Gets-the-Best-Holiday-Gift-After-Losing-Her-Beloved-Dog",
+   "published": "2026-11-25T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/womans-dog-returned-missing-good-news-6b06e15af09141.98700111.jpg",
+   "categories": [],
+   "displayTitle": "82-Year-Old Woman Gets the Best Holiday Gift After Losing Her Beloved Dog",
+   "summary": "",
+   "topics": [
+    "Animals"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "61f24b841a14",
+   "title": "Land Returned to Native American Ownership 400 Years After the First Thanksgiving",
+   "link": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach/",
+   "published": "2026-11-25T12:59:08.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "USA",
+    "Massachusetts",
+    "Thanksgiving",
+    "Conservation",
+    "History"
+   ],
+   "displayTitle": "Land Returned to Native American Ownership 400 Years After the First Thanksgiving",
+   "summary": "More than 400 years after the Pilgrims first explored the Cape Cod area, land belonging to Native Americans was returned to Indigenous ownership.",
+   "topics": [
+    "Environment",
+    "Space",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "70c9eec0ca37",
+   "title": "Good News in History, November 25",
+   "link": "https://www.goodnewsnetwork.org/events061125/",
+   "published": "2026-11-25T08:00:00.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "This Day In History",
+    "On this day"
+   ],
+   "displayTitle": "Good News in History, November 25",
+   "summary": "121 years ago today, American photographer Alfred Stieglitz opened the Little Galleries of the Photo-Secession at 291 Fifth Avenue in NYC.",
+   "topics": [
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "bf27f4f07cad",
+   "title": "Major Success Sees Viral Infections Fall 68% in Brazil After Releasing Wolbachia-Infected Mosquitoes",
+   "link": "https://www.goodnewsnetwork.org/major-success-sees-viral-infections-fall-68-in-brazil-after-releasing-wolbachia-infected-mosquitoes/",
+   "published": "2026-11-24T20:29:57.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "Health",
+    "Science",
+    "Brazil",
+    "Schools",
+    "Disease",
+    "Insects"
+   ],
+   "displayTitle": "Major Success Sees Viral Infections Fall 68% in Brazil After Releasing Wolbachia-Infected Mosquitoes",
+   "summary": "A major success in population-scale control of mosquito-borne viruses comes now from Brazil, where schoolchildren are enjoying a 68% lower risk of such diseases.",
+   "topics": [
+    "Health",
+    "Animals",
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "598bf6124f92",
+   "title": "Retired Teacher Turns Retired Musical Instruments into Bird Feeders (LOOK)",
+   "link": "https://www.goodnewsnetwork.org/retired-teacher-turns-retired-musical-instruments-into-bird-feeders-look/",
+   "published": "2026-11-24T16:30:36.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "Arts & Leisure",
+    "Birds",
+    "Arts",
+    "Social Media",
+    "Cute",
+    "Laughs",
+    "Canada",
+    "Music",
+    "Fun"
+   ],
+   "displayTitle": "Retired Teacher Turns Retired Musical Instruments into Bird Feeders (LOOK)",
+   "summary": "A Canadian man is writing a coda into the lives of scrapped musical instruments by using them to offer a free lunch to his feathered neighbors. A nibble of corn or seed comes with no strings attached at the Frets and Feathers Cafe, run by retired teacher Rob Burke from Prince Edward Island.",
+   "topics": [
+    "Culture",
+    "Animals",
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "3ee6a0b348f3",
+   "title": "The Alaska Turkey Bomb: Pilot Drops Thanksgiving Turkeys From the Sky for Remote Families",
+   "link": "https://www.sunnyskyz.com/good-news/6363/The-Alaska-Turkey-Bomb-Pilot-Drops-Thanksgiving-Turkeys-From-the-Sky-for-Remote-Families",
+   "published": "2026-11-24T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/alaska-turkey-bomb-LG-6b0596a64d4dc5.86045483.webp",
+   "categories": [],
+   "displayTitle": "The Alaska Turkey Bomb: Pilot Drops Thanksgiving Turkeys From the Sky for Remote Families",
+   "summary": "",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "14cde24b98ff",
+   "title": "A Childhood Promise Mobilizes ‘Thanksgiving Heroes,’ Serving Thousands Nationwide This Holiday",
+   "link": "https://www.goodnewsnetwork.org/thanksgiving-heroes-rob-adams-childhood-promise/",
+   "published": "2026-11-24T12:52:48.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "Inspiring",
+    "Charity",
+    "Food",
+    "Thanksgiving"
+   ],
+   "displayTitle": "A Childhood Promise Mobilizes ‘Thanksgiving Heroes,’ Serving Thousands Nationwide This Holiday",
+   "summary": "What began as an 11-year-old boy’s promise to his mother has launched ‘Thanksgiving Heroes,’ a nationwide effort to bring holiday meals to those in need. This year, they will feed 3,600 families in Utah alone.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ef286f6a211f",
+   "title": "Charity Swaps Tuition Fees for Coconuts So Every Islander Can Afford School",
+   "link": "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
+   "published": "2026-11-24T12:30:30.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "Inspiring",
+    "Schools",
+    "Uplifting",
+    "Christians",
+    "Federated States of Micronesia",
+    "Good Ideas",
+    "Education",
+    "Charity",
+    "Crop"
+   ],
+   "displayTitle": "Charity Swaps Tuition Fees for Coconuts So Every Islander Can Afford School",
+   "summary": "The coconut palm is often called the Tree of 1,000 Uses, though ‘school tuition voucher’ is not typically one of those 1,000.",
+   "topics": [
+    "Community",
+    "Environment"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "5e3f8f205f78",
+   "title": "When Your Doctor Prescribes a Visit to an Art Gallery",
+   "link": "https://greatergood.berkeley.edu/article/item/when_your_doctor_prescribes_a_visit_to_an_art_gallery",
+   "published": "2026-11-24T12:04:00.000Z",
+   "sourceId": "greatergood",
+   "source": "Greater Good Magazine (UC Berkeley)",
+   "section": "mind",
+   "image": "https://greatergood.berkeley.edu/images/uploads/Installation_view_of_That_Green_Ideal_Emily_Carr_and_the_Idea_of_Nature__Photo_Vancouver_Art_Gallery_-_WEB.jpg",
+   "categories": [],
+   "displayTitle": "When Your Doctor Prescribes a Visit to an Art Gallery",
+   "summary": "The soulful deep greens and browns of British Columbia’s forests weave together with ferns and moss, catching the light through the tops of ancient firs and cedars. The trees sway, and the earth rises and falls among the rocks. But in this case, the view isn’t from the trail.",
+   "topics": [
+    "Health",
+    "Relationships"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "3d373dfcfe3f",
+   "title": "Good News in History, November 24",
+   "link": "https://www.goodnewsnetwork.org/events061124/",
+   "published": "2026-11-24T08:00:00.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "This Day In History",
+    "On this day"
+   ],
+   "displayTitle": "Good News in History, November 24",
+   "summary": "167 years ago today, the British naturalist and geologist Charles Darwin published On the Origin of Species explaining his theory of evolution.",
+   "topics": [
+    "Animals",
+    "Culture"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ecabf50d36a8",
+   "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
+   "link": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
+   "published": "2026-11-23T22:00:41.000Z",
+   "sourceId": "gnn",
+   "source": "Good News Network",
+   "section": "good",
+   "image": null,
+   "categories": [
+    "Inspiring",
+    "War",
+    "Schools",
+    "Massachusetts",
+    "Letters",
+    "Fathers",
+    "Found",
+    "Great Kids",
+    "Heartwarming",
+    "Kindness",
+    "Vietnam",
+    "Veterans"
+   ],
+   "displayTitle": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
+   "summary": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam. None of them had any idea of the impact their letters had on the veteran, until his son, almost 60 years later, began searching them out.",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "8bb3e09f3b49",
+   "title": "What Happens When Elders Share Their Stories",
+   "link": "https://greatergood.berkeley.edu/article/item/what_happens_when_elders_share_their_stories",
+   "published": "2026-11-23T15:39:00.000Z",
+   "sourceId": "greatergood",
+   "source": "Greater Good Magazine (UC Berkeley)",
+   "section": "mind",
+   "image": null,
+   "categories": [],
+   "displayTitle": "What Happens When Elders Share Their Stories",
+   "summary": "When I moved from the San Francisco Bay Area to a small, rural town in Vermont, I wanted to find a way to contribute to the local community. Knowing there was a significant senior population here, I reached out to the town librarian with hopes of helping elders share their stories.",
+   "topics": [
+    "Self-Awareness",
+    "Relationships"
+   ],
+   "readMinutes": 4
+  },
+  {
+   "id": "4990aa49c257",
+   "title": "He Learned A Womanand#039;s Husband Was Deployed Overseas, So He Offered To Take Care Of Her Yard For Free Until He Returns",
+   "link": "https://www.sunnyskyz.com/good-news/6362/He-Learned-A-Womanand-039-s-Husband-Was-Deployed-Overseas-So-He-Offered-To-Take-Care-Of-Her-Yard-For-Free-Until-He-Returns",
+   "published": "2026-11-23T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/man-cuts-womans-lawn-husband-military-deployment-6b0441ad36c419.75177875.jpg",
+   "categories": [],
+   "displayTitle": "He Learned A Womanand#039;s Husband Was Deployed Overseas, So He Offered To Take Care Of Her Yard For Free Until He Returns",
+   "summary": "",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  },
+  {
+   "id": "ad8d474ac968",
+   "title": "Teenager Learned to Cook to Help His Sick Mom. Now Millions Are Cheering Him On",
+   "link": "https://www.sunnyskyz.com/good-news/6361/Teenager-Learned-to-Cook-to-Help-His-Sick-Mom-Now-Millions-Are-Cheering-Him-On",
+   "published": "2026-11-21T13:00:00.000Z",
+   "sourceId": "sunnyskyz",
+   "source": "Sunny Skyz",
+   "section": "good",
+   "image": "https://pub-1c31579dfca6402ebca842d57e4a19b2.r2.dev/uploads/Joey-Charney-chef-6b01a262e19235.77954704.jpg",
+   "categories": [],
+   "displayTitle": "Teenager Learned to Cook to Help His Sick Mom. Now Millions Are Cheering Him On",
+   "summary": "",
+   "topics": [
+    "Community"
+   ],
+   "readMinutes": 2
+  }
+ ]
+}
